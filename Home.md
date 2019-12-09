@@ -7,7 +7,7 @@ Welcome to the camunda wiki!
  * Forms
  * Extensions
 * Server task
- * General
+** General
  * Connector
 * Camunda server setup
 * Camunda server and ePlatform
