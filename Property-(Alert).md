@@ -8,5 +8,5 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-alert-editor-example.png)
 ### Code example
 ```
-<camunda:property id="alert" value="Please provide data" />
+<camunda:property id="alert" value="Required information" />
 ```
