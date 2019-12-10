@@ -10,6 +10,7 @@
 * [inner](https://github.com/idega/camunda/wiki/Property-(inner));
 * [readonly](https://github.com/idega/camunda/wiki/Property-(readonly));
 * [required](https://github.com/idega/camunda/wiki/Property-(required));
+* [styleClass](https://github.com/idega/camunda/wiki/Property-(styleClass));
 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing));
 * [type](https://github.com/idega/camunda/wiki/Property-(type));
 ### UI example
