@@ -1,5 +1,6 @@
 ### Definition
 * A form field representing input of e-mail address;
+* Property "[type](https://github.com/idega/camunda/wiki/Property-(type))" should be set to "email";
 * Should be used with "[alert](https://github.com/idega/camunda/wiki/Property-(alert))" property to inform about wrong email value;
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-email-ui-example.png)
@@ -7,7 +8,7 @@
 ```
 <camunda:formField 
     id="string_emailAddress" 
-    label="Email" 
+    label="E-mail" 
     type="string">
     <camunda:properties>
         <camunda:property id="type" value="email" />
