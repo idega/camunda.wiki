@@ -19,11 +19,11 @@
         <camunda:property 
             id="option" 
             value="no" 
-            name="no" />
+            name="No" />
         <camunda:property 
             id="option" 
             value="undecided" 
-            name="undecided" />
+            name="Do not know" />
     </camunda:properties>
 </camunda:formField>
 ```
