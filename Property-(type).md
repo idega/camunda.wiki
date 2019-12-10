@@ -1,11 +1,11 @@
 ### Definition
 * Property defines way the field will be displayed. Possible options are:
-    * text;
+    * [text](https://www.w3schools.com/tags/att_input_type_text.asp);
     * textarea;
-    * tel;
+    * [tel](https://www.w3schools.com/tags/att_input_type_tel.asp);
     * [email](https://www.w3schools.com/tags/att_input_type_email.asp);
     * [date](https://www.w3schools.com/tags/att_input_type_date.asp);
-    * time;
+    * [time](https://www.w3schools.com/tags/att_input_type_time.asp);
     * [radio](https://www.w3schools.com/tags/att_input_type_radio.asp);
     * [checkbox](https://www.w3schools.com/tags/att_input_type_checkbox.asp);
     * select;
