@@ -15,7 +15,7 @@
     <camunda:properties>
         <camunda:property 
             id="comment" 
-            value="Does not apply to infiltration with groundwater as recipient" />
+            value="Does not apply infiltrates that have groundwater as recipient" />
     </camunda:properties>
 </camunda:formField>
 ```
