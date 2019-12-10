@@ -1,5 +1,6 @@
 ### Definition
-* Property defines [select](https://www.w3schools.com/tags/tag_select.asp) item, [checkbox](https://www.w3schools.com/tags/att_input_type_checkbox.asp) or [radio](https://www.w3schools.com/tags/att_input_type_radio.asp) box;
+* A form field representing input of e-mail address;
+* Should be used with "[alert](https://github.com/idega/camunda/wiki/Property-(alert))" property to inform about wrong email value;
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-email-ui-example.png)
 ### Code example
@@ -10,6 +11,7 @@
     type="string">
     <camunda:properties>
         <camunda:property id="type" value="email" />
+        <camunda:property id="alert" value="Wrong input value!" />
     </camunda:properties>
 </camunda:formField>
 ```
