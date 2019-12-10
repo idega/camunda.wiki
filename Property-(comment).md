@@ -8,7 +8,10 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-info-editor-example.png)
 ### Code example
 ```
-<camunda:formField id="string_recipient_type" label="After treatment, water is led to" type="string">
+<camunda:formField 
+    id="string_recipient_type" 
+    label="After treatment, water is led to" 
+    type="string">
     <camunda:properties>
         <camunda:property 
             id="comment" 
