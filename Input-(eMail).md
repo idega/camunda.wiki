@@ -22,7 +22,7 @@
     type="string">
     <camunda:properties>
         <camunda:property id="type" value="email" />
-        <camunda:property id="alert" value="Wrong input value!" />
+        <camunda:property id="alert" value="Required information" />
     </camunda:properties>
 </camunda:formField>
 ```
