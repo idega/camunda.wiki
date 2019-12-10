@@ -7,5 +7,23 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-option-editor-example.png)
 ### Code example
 ```
-<camunda:property id="comment" value="Does not apply infiltrates that have groundwater as recipient" />
+<camunda:formField 
+    id="string_water_protection_area" 
+    label="Cistern is located within a water protection area" 
+    type="string">
+    <camunda:properties>
+        <camunda:property 
+            id="option" 
+            value="yes" 
+            name="Yes" />
+        <camunda:property 
+            id="option" 
+            value="no" 
+            name="no" />
+        <camunda:property 
+            id="option" 
+            value="undecided" 
+            name="undecided" />
+    </camunda:properties>
+</camunda:formField>
 ```
