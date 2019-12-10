@@ -8,5 +8,5 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-trailing-editor-example.png)
 ### Code example
 ```
-<camunda:property id="trailing" value="number of households" />
+<camunda:property id="trailing" value="households" />
 ```
