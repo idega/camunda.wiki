@@ -1,5 +1,5 @@
 ### Definition
-* A form field representing input of e-mail address;
+* A [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) representing input of e-mail address;
 * Property "[type](https://github.com/idega/camunda/wiki/Property-(type))" should be set to "email";
 * Should be used with "[alert](https://github.com/idega/camunda/wiki/Property-(alert))" property to inform about wrong email value;
 ### Supported properties:
