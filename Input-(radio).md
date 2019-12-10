@@ -28,7 +28,7 @@
         <camunda:property 
             id="option" 
             value="no" 
-            name="no" />
+            name="No" />
         <camunda:property 
             id="option" 
             value="undecided" 
