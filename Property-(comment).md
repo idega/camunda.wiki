@@ -10,7 +10,7 @@
 ```
 <camunda:formField 
     id="string_recipient_type" 
-    label="After treatment, water is led to" 
+    label="After the purification, water is led to" 
     type="string">
     <camunda:properties>
         <camunda:property 
