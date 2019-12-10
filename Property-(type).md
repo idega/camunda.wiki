@@ -3,12 +3,13 @@
     * text;
     * textarea;
     * tel;
-    * email;
-    * date;
+    * [email](https://www.w3schools.com/tags/att_input_type_email.asp);
+    * [date](https://www.w3schools.com/tags/att_input_type_date.asp);
     * time;
-    * radio;
-    * checkbox;
+    * [radio](https://www.w3schools.com/tags/att_input_type_radio.asp);
+    * [checkbox](https://www.w3schools.com/tags/att_input_type_checkbox.asp);
     * select;
+    * [file](https://www.w3schools.com/tags/att_input_type_file.asp);
     * group;
     * group-select;
 * The value can be simple text or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
