@@ -8,14 +8,5 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-info-editor-example.png)
 ### Code example
 ```
-<camunda:formField 
-    id="string_recipient_type" 
-    label="After the purification, water is led to" 
-    type="string">
-    <camunda:properties>
-        <camunda:property
-            id="comment"
-            value="Does not apply infiltrates that have groundwater as recipient" />
-    </camunda:properties>
-</camunda:formField>
+<camunda:property id="comment" value="Does not apply infiltrates that have groundwater as recipient" />
 ```
