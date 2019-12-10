@@ -8,5 +8,5 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-info-editor-example.png)
 ### Code example
 ```
-<camunda:property id="info" value="Enligt avfallsförordningen (2011:927)" />
+<camunda:property id="comment" value="Does not apply infiltrates that have groundwater as recipient" />
 ```
