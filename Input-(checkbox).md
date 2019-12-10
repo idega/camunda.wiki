@@ -17,11 +17,34 @@
 ### Code example
 ```
 <camunda:formField 
-    id="string_comment" 
-    label="Other information" 
+    id="string_ventilationType" 
+    label="Activity" 
     type="string">
     <camunda:properties>
-        <camunda:property id="type" value="textarea" />
+        <camunda:property 
+            id="type" 
+            value="checkbox" />
+        <camunda:property 
+            id="option" 
+            value="pedicure" 
+            name="pedicure" />
+        <camunda:property 
+            id="option" 
+            value="acupuncture" 
+            name="acupuncture" />
+        <camunda:property 
+            id="option" 
+            value="piercing" 
+            name="piercing" />
+        <camunda:property 
+            id="option" 
+            value="tattoo" 
+            name="tattoo" />
+        <camunda:property 
+            id="option" 
+            value="other" 
+            name="other" 
+            variables="string_ventilationType_other"/>
     </camunda:properties>
 </camunda:formField>
 ```
