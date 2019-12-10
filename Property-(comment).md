@@ -13,9 +13,9 @@
     label="After the purification, water is led to" 
     type="string">
     <camunda:properties>
-        <camunda:property 
-            id="comment" 
-            value="Does not apply infiltrates that have groundwater as recipient" />
+        **<camunda:property **
+            **id="comment" **
+            **value="Does not apply infiltrates that have groundwater as recipient" />**
     </camunda:properties>
 </camunda:formField>
 ```
