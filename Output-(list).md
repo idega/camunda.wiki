@@ -13,7 +13,7 @@
 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing));
 * [type](https://github.com/idega/camunda/wiki/Property-(type));
 ### UI example
-![example](https://github.com/idega/camunda/blob/master/docs/images/input-list-ui-example.png)
+![example](https://github.com/idega/camunda/blob/master/docs/images/output-list-ui-example.png)
 ### Code example
 ```
     id="string_optional_attachments" 
