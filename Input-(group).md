@@ -1,6 +1,6 @@
 ### Definition
 * A [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) which allows to group other [form fields](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) by defining:
-    * Property [variable](https://github.com/idega/camunda/wiki/Property-(variable)) defines which [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) should be included to group;
+    * Property [variable](https://github.com/idega/camunda/wiki/Property-(variable)) defines which [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) should be included to group. It is important that:
         * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must be created first;
         * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must have property [variable](https://github.com/idega/camunda/wiki/Property-(variable)) set to "true";
     * Property [default](https://github.com/idega/camunda/wiki/Property-(default)) defines amount of times this group should be repeated by default in this [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield): 
