@@ -36,3 +36,4 @@
                 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
                 * [type](https://github.com/idega/camunda/wiki/Property-(type))
                 * [variable](https://github.com/idega/camunda/wiki/Property-(variable))
+        * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
