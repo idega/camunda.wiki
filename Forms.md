@@ -4,6 +4,9 @@
 * [Form fields](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) are listed in "[Visual Elements](https://github.com/idega/camunda/wiki/Visual-Elements)" section. 
 * [Form fields](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) can be customized with additional properties defined in "[Properties](https://github.com/idega/camunda/wiki/Properties)" section.
 
+### [BPMN editor](https://bpmn.idega.is) example
+![Example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-editor-example.png)
+
 ### Code example
 ```
 <bpmn2:userTask 
