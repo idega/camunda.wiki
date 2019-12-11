@@ -41,7 +41,7 @@
             * File Viewer
             * Help Text
             * [Hidden](https://github.com/idega/camunda/wiki/Task-Property-(hidden))
-            * Initial Task
+            * [Initial Task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask))
             * Loading process variable
             * Open Task
             * Result Task
