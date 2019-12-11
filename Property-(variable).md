@@ -8,6 +8,7 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-editor-example.png)
 ### Code example
 ```
+<!-- Defining first inner field -->
 <camunda:formField 
     id="string_first_description" 
     label="First description" 
