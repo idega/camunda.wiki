@@ -50,6 +50,21 @@
                 * Handler
                 * Owner
             * Status
+                * Closed
+                * Created
+                * Deleted
+                * Denied
+                * Error occurred
+                * Finished
+                * Granted
+                * Inactive
+                * Moved
+                * Open
+                * Pending
+                * Placed
+                * Reviewed
+                * Report
+                * Waiting
             * Timeline
             * Type
                 * Decision
