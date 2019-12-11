@@ -1,5 +1,5 @@
 ### Definition
-* Property defines if current task should be visible as a result task in case viewer;
+* Property defines if current task should be visible as a case resolution task in case viewer;
 * This property can be used in all user tasks;
 * The value "true", "false" or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
 ### [BPMN editor](https://bpmn.idega.is) example
