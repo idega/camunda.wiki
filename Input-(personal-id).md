@@ -17,7 +17,7 @@
 ```
 <camunda:formField 
     id="string_ownerId" 
-    label="Person/org.nr." 
+    label="Indovidual/org.nr." 
     type="string">
     <camunda:properties>
         <camunda:property 
