@@ -16,13 +16,13 @@
     <bpmn2:extensionElements>
         <camunda:formData>
             <camunda:formField 
-                id="string_caseIdentifier" 
-                label="Case number" 
+                id="string_first_name" 
+                label="First name:" 
                 type="string">
             </camunda:formField>
             <camunda:formField 
-                id="string_caseDescription" 
-                label="Case number" 
+                id="string_last_name" 
+                label="Last name:" 
                 type="string">
             </camunda:formField>
         </camunda:formData>
