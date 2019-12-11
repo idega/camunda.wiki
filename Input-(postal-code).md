@@ -18,7 +18,7 @@
 ```
 <camunda:formField 
     id="string_ownerPostCode" 
-    label="Postal code" 
+    label="ZIP" 
     type="string">
     <camunda:properties>
         <camunda:property 
