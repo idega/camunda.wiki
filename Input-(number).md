@@ -17,8 +17,8 @@
 ### Code example
 ```
 <camunda:formField 
-    id="string_coolant_amount" 
-    label="Amount" 
+    id="string_sewage_households_amount" 
+    label="Sewage treatment from" 
     type="string">
     <camunda:properties>
         <camunda:property 
@@ -26,7 +26,7 @@
             value="number" />
         <camunda:property 
             id="trailing" 
-            value="kg" />
+            value="number of households" />
     </camunda:properties>
 </camunda:formField>
 ```
