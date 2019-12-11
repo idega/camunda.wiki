@@ -42,7 +42,7 @@
             * Help Text
             * [Hidden](https://github.com/idega/camunda/wiki/Task-Property-(hidden))
             * [Initial Task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask))
-            * Loading process variable
+            * [Loading process variable](https://github.com/idega/camunda/wiki/Task-Property-(loadProcessVariables))
             * Open Task
             * Result Task
             * Role
