@@ -2,8 +2,6 @@
 * Property defines form name that should be submitted after submitting current form;
 * This property can be used in all tasks;
 * The value is a key of form or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
-### UI example
-![example](https://github.com/idega/camunda/blob/master/docs/images/task-property-auto-submit-ui-example.png)
 ### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-auto-submit-editor-example.png)
 ### Code example
