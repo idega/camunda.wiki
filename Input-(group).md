@@ -1,12 +1,12 @@
 ### Definition
-* A [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) which allows to group other form fields;
-* Property [variable](https://github.com/idega/camunda/wiki/Property-(variable)) defines which fields should be included to group;
-    * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must be created first;
-    * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must have property [variable](https://github.com/idega/camunda/wiki/Property-(variable)) set to "true";
-* Property [default](https://github.com/idega/camunda/wiki/Property-(default)) defines amount of times this group should be repeated by default in this [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield): 
-    * Rendered groups amount can be increased by using "+" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-plus-ui-example.png)
-    * Rendered groups amount can be decreased by using "x" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-minus-ui-example.png)
-    * If no [default](https://github.com/idega/camunda/wiki/Property-(default)) property is defined, it is assumed that group should not be repeated;
+* A [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) which allows to group other [form fields](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) by defining:
+    * Property [variable](https://github.com/idega/camunda/wiki/Property-(variable)) defines which fields should be included to group;
+        * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must be created first;
+        * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must have property [variable](https://github.com/idega/camunda/wiki/Property-(variable)) set to "true";
+    * Property [default](https://github.com/idega/camunda/wiki/Property-(default)) defines amount of times this group should be repeated by default in this [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield): 
+        * Rendered groups amount can be increased by using "+" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-plus-ui-example.png)
+        * Rendered groups amount can be decreased by using "x" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-minus-ui-example.png)
+        * If no [default](https://github.com/idega/camunda/wiki/Property-(default)) property is defined, it is assumed that group should not be repeated;
 ### Supported properties:
 * [alert](https://github.com/idega/camunda/wiki/Property-(alert));
 * [comment](https://github.com/idega/camunda/wiki/Property-(comment));
