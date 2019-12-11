@@ -4,7 +4,7 @@ Welcome to the camunda wiki!
     * Lanes
 * User task
     * General
-    * Forms
+    * [Forms](https://github.com/idega/camunda/wiki/Forms)
     * Extensions
 * Server task
     * General
