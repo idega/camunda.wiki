@@ -8,7 +8,9 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-editor-example.png)
 ### Code example
 ```
-<!-- Defining first inner field -->
+<!-- 
+    Defining first inner field 
+-->
 <camunda:formField 
     id="string_first_description" 
     label="First description" 
@@ -19,6 +21,10 @@
             value="true" />
     </camunda:properties>
 </camunda:formField>
+
+<!-- 
+    Defining second inner field 
+-->
 <camunda:formField 
     id="string_second_description" 
     label="Second description" 
@@ -29,6 +35,10 @@
             value="true" />
     </camunda:properties>
 </camunda:formField>
+
+<!-- 
+    Defining third inner field 
+-->
 <camunda:formField 
     id="string_third_description" 
     label="Third description" 
@@ -39,6 +49,10 @@
             value="true" />
     </camunda:properties>
 </camunda:formField>
+
+<!-- 
+    Defining fourth inner field 
+-->
 <camunda:formField 
     id="string_other_description" 
     label="Other description" 
@@ -49,6 +63,10 @@
             value="true" />
     </camunda:properties>
 </camunda:formField>
+
+<!-- 
+    Defining group of inner fields
+-->
 <camunda:formField 
     id="string_group" 
     type="string">
