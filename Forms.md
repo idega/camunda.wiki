@@ -15,7 +15,7 @@
 <bpmn2:userTask 
     id="submit_application" 
     name="Submit application" 
-    camunda:formKey="application_form">
+    camunda:formKey="submit_application">
     <bpmn2:extensionElements>
         <camunda:formData>
             <camunda:formField 
