@@ -17,7 +17,7 @@
                 * [Password](https://github.com/idega/camunda/wiki/Input-(password))
                 * [Social Security Number](https://github.com/idega/camunda/wiki/Input-(personal-id))
                 * [Subtitle](https://github.com/idega/camunda/wiki/Output-(subtitle))
-                * [Phone number](https://github.com/idega/camunda/wiki/Input-(phone))
+                * [Phone Number](https://github.com/idega/camunda/wiki/Input-(phone))
                 * [Postal Code](https://github.com/idega/camunda/wiki/Input-(postal-code))
                 * [Radio Box](https://github.com/idega/camunda/wiki/Input-(radio))
                 * [Simple Text](https://github.com/idega/camunda/wiki/Input-(text))
