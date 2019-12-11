@@ -40,7 +40,7 @@
             * [Auto Submitted Task](https://github.com/idega/camunda/wiki/Task-Property-(autoSubmit))
             * File Viewer
             * Help Text
-            * Hidden
+            * [Hidden](https://github.com/idega/camunda/wiki/Task-Property-(hidden))
             * Initial Task
             * Loading process variable
             * Open Task
