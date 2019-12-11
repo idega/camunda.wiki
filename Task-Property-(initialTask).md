@@ -1,5 +1,5 @@
 ### Definition
-* Property defines if current task should be first to be displayed;
+* Property defines if current task is first to be displayed;
 * This property can be used in all user tasks;
 * The value must be "true" for initial task
 ### [BPMN editor](https://bpmn.idega.is) example
