@@ -18,6 +18,7 @@
 * [type](https://github.com/idega/camunda/wiki/Property-(type));
 * [variable](https://github.com/idega/camunda/wiki/Property-(variable));
 ### UI example
+![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-plus-ui-example.png)
 ![example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-ui-example.png)
 ### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-editor-example.png)
