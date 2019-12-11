@@ -37,7 +37,7 @@
                 * [type](https://github.com/idega/camunda/wiki/Property-(type))
                 * [variable](https://github.com/idega/camunda/wiki/Property-(variable))
         * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
-            * Auto Submitted Task
+            * [Auto Submitted Task](https://github.com/idega/camunda/wiki/Property-(autoSubmit))
             * File Viewer
             * Help Text
             * Hidden
