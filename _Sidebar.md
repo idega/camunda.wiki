@@ -37,3 +37,14 @@
                 * [type](https://github.com/idega/camunda/wiki/Property-(type))
                 * [variable](https://github.com/idega/camunda/wiki/Property-(variable))
         * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
+            * Help Text
+            * Hidden
+            * Initial Task
+            * Loading process variable
+            * Role
+                * Invited
+                * Handler
+                * Owner
+            * Status
+            * Timeline
+            * Type
