@@ -96,16 +96,16 @@
             value="1" />
         <camunda:property 
             id="variable" 
-            value="string_description" />
+            value="string_first_description" />
         <camunda:property 
             id="variable" 
-            value="string_description_of_feed_handling" />
+            value="string_second_description" />
         <camunda:property 
             id="variable" 
-            value="string_measures_to_prevent_inconveniencing" />
+            value="string_third_description" />
         <camunda:property 
             id="variable" 
-            value="string_other_information" />
+            value="string_other_description" />
     </camunda:properties>
 </camunda:formField>
 ```
