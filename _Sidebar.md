@@ -74,3 +74,9 @@
                 * Decision
                 * Receipt
                 * Invitation
+    * Server task
+        * General
+        * Connector
+    * Camunda server setup
+    * Camunda server and ePlatform
+        * Connection setup
