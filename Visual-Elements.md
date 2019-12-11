@@ -1,3 +1,5 @@
+### Definition
+[Camunda framework](https://docs.camunda.org/manual/7.7/) provides possibility to create user interface by using [Camunda extension elements](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/). [ePlatform](http://idega.is/pages/vorur/eplatform/?iw_language=en) extends these possibilities even further with additional input/output [form fields](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield):
 * [Checkbox](https://github.com/idega/camunda/wiki/Input-(checkbox))
 * [Color](https://github.com/idega/camunda/wiki/Input-(color))
 * [Date](https://github.com/idega/camunda/wiki/Input-(date))
