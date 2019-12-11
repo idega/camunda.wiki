@@ -2,7 +2,9 @@
     * User task
         * [Forms](https://github.com/idega/camunda/wiki/Forms)
             * Elements
-                * Text
+                * [Checkbox](https://github.com/idega/camunda/wiki/Input-(checkbox))
+                * [Color](https://github.com/idega/camunda/wiki/Input-(color))
+                * [Date](https://github.com/idega/camunda/wiki/Input-(date))
             * [Properties](https://github.com/idega/camunda/wiki/Properties)
                 * [alert](https://github.com/idega/camunda/wiki/Property-(alert))
                 * [comment](https://github.com/idega/camunda/wiki/Property-(comment))
