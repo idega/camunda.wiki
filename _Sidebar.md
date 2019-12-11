@@ -3,6 +3,7 @@
         * Localization bundle
         * Lanes
     * User Task
+        * General
         * [Forms](https://github.com/idega/camunda/wiki/Forms)
             * [Visual Elements](https://github.com/idega/camunda/wiki/Visual-Elements)
                 * [Checkbox](https://github.com/idega/camunda/wiki/Input-(checkbox))
