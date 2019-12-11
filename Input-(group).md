@@ -85,11 +85,15 @@
 -->
 <camunda:formField 
     id="string_group" 
-    type="string">
+    type="string"
+    label="2. Manager">
     <camunda:properties>
         <camunda:property 
             id="type" 
             value="group" />
+        <camunda:property 
+            id="default" 
+            value="1" />
         <camunda:property 
             id="variable" 
             value="string_description" />
