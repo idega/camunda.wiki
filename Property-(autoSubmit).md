@@ -1,7 +1,7 @@
 ### Definition
-* Property defines message which will be displayed as text explaining input;
+* Property defines form name that should be submitted after submitting current form;
 * This property can be used in all tasks;
-* The value can be simple text or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
+* The value is a key of form or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/task-property-auto-submit-ui-example.png)
 ### [BPMN editor](https://bpmn.idega.is) example
