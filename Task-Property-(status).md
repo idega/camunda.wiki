@@ -7,7 +7,9 @@
         * Status should be used when the last task is submitted.
         * Status prevents submitting new tasks of process.
     * "Created" **(CREA)**
+        * Status indicates that [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted, but claim/request is not ready for processing.
     * "Deleted" **(DELE)** 
+        * Status indicates that client claim/request was removed with or without processing it.
     * "Denied" **(AVSL)**
         * Status indicates that client request/claim has been denied. 
     * "Error occurred" **(ERRR)**
