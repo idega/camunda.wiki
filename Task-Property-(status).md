@@ -8,19 +8,20 @@
     * "Created" **(CREA)**
     * "Deleted" **(DELE)** 
     * "Denied" **(AVSL)**
-        * Status notifies that client application or client request of some government service has been denied. 
+        * Status notifies that client application or client request/claim has been denied. 
     * "Error occurred" **(ERRR)**
     * "Finished" **(FINI)**
     * "Granted" **(BVJD)** 
-        * Status notifies that client application or client request of some government service has been approved. 
+        * Status notifies that client request/claim of some government service has been approved. 
     * "Inactive" **(TYST)**
     * "Moved" **(FLYT)**
     * "Open" **(UBEH)** 
-        * Status should be used when new process instance is created. 
-        * Process instance is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
+        * Status should be used when new claim/request is created. 
+        * Claim/request is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
     * "Pending" **(PEND)**
     * "Placed" **(PLAC)**
     * "Reviewed" **(OMPR)**
+        * Status defines that claim/request was reviewed by responsible person, but he has not decided whether to accept or reject claim/request
     * "Report" **(REPO)**
     * "Waiting" **(WAIT)**
 ### [BPMN editor](https://bpmn.idega.is) example
