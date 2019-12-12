@@ -23,6 +23,7 @@
         * Status should be used when new claim/request is created. 
         * Claim/request is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
     * "Pending" **(PEND)**
+        * Status indicates that claim/request is waiting for responsible person to be processed.
     * "Placed" **(PLAC)**
     * "Ready" **(KLAR)**
         * Status indicates that claim/request has been processed by responsible person and information is ready for client to review.
