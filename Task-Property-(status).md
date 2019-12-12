@@ -13,6 +13,8 @@
         * Status prevents submitting new tasks of process.
     * "Created" **(CREA)**
         * Status indicates that [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted, but claim/request is not ready for processing.
+    * "Data collecting" **(DACO)**
+        * Status indicates that responsible person is searching for additional information regarding the claim/request. 
     * "Deleted" **(DELE)** 
         * Status indicates that client claim/request was removed with or without processing it.
     * "Denied" **(AVSL)**
