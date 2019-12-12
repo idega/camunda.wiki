@@ -3,6 +3,7 @@
 * This property can be used in all tasks;
 * The value one of known statuses or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
     * "Canceled" **(UPPS)**
+        * Status indicates that claim/request was canceled by client or responsible person and it will not be processed.
     * "Closed" **(SHUT)**
         * Status should be used when the last task is submitted.
         * Status prevents submitting new tasks of process.
