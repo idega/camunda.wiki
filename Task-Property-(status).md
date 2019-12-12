@@ -9,13 +9,15 @@
     * "Created" **(CREA)**
     * "Deleted" **(DELE)** 
     * "Denied" **(AVSL)**
-        * Status notifies that client request/claim has been denied. 
+        * Status indicates that client request/claim has been denied. 
     * "Error occurred" **(ERRR)**
     * "Finished" **(FINI)**
-        * Status notifies that client request/claim has been processed and final decision has been made by responsible person.
+        * Status indicates that client request/claim has been processed and final decision has been made by responsible person.
     * "Granted" **(BVJD)** 
-        * Status notifies that client request/claim of some government service has been approved. 
+        * Status indicates that client request/claim of some government service has been approved. 
     * "Inactive" **(TYST)**
+    * "In Progess" **(INPR)** 
+        * Status indicates that responsible person has started analyzing on claim/request.
     * "Moved" **(FLYT)**
     * "Open" **(UBEH)** 
         * Status should be used when new claim/request is created. 
@@ -24,10 +26,10 @@
     * "Placed" **(PLAC)**
     * "Ready" **(KLAR)**
     * "Reviewed" **(OMPR)**
-        * Status defines that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request.
+        * Status indicates that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request.
     * "Report" **(REPO)**
     * "Waiting" **(WAIT)** 
-        * Status shows that current process is waiting for user action.
+        * Status indicates that current process is waiting for user action.
 ### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-status-editor-example.png)
 ### Code example
