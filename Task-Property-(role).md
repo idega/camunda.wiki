@@ -5,15 +5,13 @@
     * The role name can be any sequence of symbols
         * Value must be assigned as role to group:
             1. Go to `http://domain.com/workspace/content/users/?iw_language=en` 
-            2. Choose group to assign role:
-            3. Enter value of new role:
+            2. Choose group to assign role: ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-role-group-editor-example.png)
+            3. Enter value of new role: ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-role-creation-editor-example.png)
             4. Select checkbox near new role: ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-role-assingment-editor-example.png)
-
     * The comma separated privileges can have these values only:
         * read
         * write
         * read,write
-
 ### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-role-editor-example.png)
 ### Code example
