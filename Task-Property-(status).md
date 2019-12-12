@@ -2,6 +2,8 @@
 * Property defines what process status will be displayed after submitting task;
 * This property can be used in all tasks;
 * The value one of known statuses or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
+    * "Archived" **(ARCH)**
+        * Status indicated that claim/request was moved to archive.
     * "Canceled" **(UPPS)**
         * Status indicates that claim/request was canceled by client or responsible person and it will not be processed.
     * "Closed" **(SHUT)**
@@ -21,6 +23,8 @@
     * "Inactive" **(TYST)**
     * "In Progess" **(INPR)** 
         * Status indicates that responsible person has started analyzing on claim/request.
+    * "Locked" **(LOCK)**
+        * Status indicates that client request/claim is not available form further processing. 
     * "Moved" **(FLYT)**
     * "Open" **(UBEH)** 
         * Status should be used when new claim/request is created. 
