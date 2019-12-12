@@ -3,7 +3,9 @@
 * This property can be used in all tasks;
 * The value one of known statuses or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
     * "Archived" **(ARCH)**
-        * Status indicated that claim/request was moved to archive.
+        * Status indicates that claim/request was moved to archive.
+    * "Assigned" **(ASSI)**
+        * Status indicates that client claim/request now has responsible person to process it.
     * "Canceled" **(UPPS)**
         * Status indicates that claim/request was canceled by client or responsible person and it will not be processed.
     * "Closed" **(SHUT)**
