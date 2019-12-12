@@ -50,7 +50,7 @@
             * [Open Task](https://github.com/idega/camunda/wiki/Task-Property-(openTask))
             * [Result Task](https://github.com/idega/camunda/wiki/Task-Property-(resultTask))
             * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
-            * Status
+            * [Status](https://github.com/idega/camunda/wiki/Task-Property-(status))
                 * Closed
                 * Created
                 * Deleted
