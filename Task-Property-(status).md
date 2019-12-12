@@ -11,7 +11,7 @@
     * "Granted" **(BVJD)**
     * "Inactive" **(TYST)**
     * "Moved" **(FLYT)**
-    * "Open" **(UBEH)** is usually the first state used
+    * "Open" **(UBEH)** status should be used when new process instance is created. Process instance is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
     * "Pending" **(PEND)**
     * "Placed" **(PLAC)**
     * "Reviewed" **(OMPR)**
