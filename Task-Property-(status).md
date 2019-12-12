@@ -12,9 +12,9 @@
         * Status indicates that client request/claim has been denied. 
     * "Error occurred" **(ERRR)**
     * "Finished" **(FINI)**
-        * Status indicates that client request/claim has been processed and final decision has been made by responsible person.
+        * Status indicates that client request/claim has been processed and client agreed to decision.
     * "Granted" **(BVJD)** 
-        * Status indicates that client request/claim of some government service has been approved. 
+        * Status indicates that client request/claim has been approved. 
     * "Inactive" **(TYST)**
     * "In Progess" **(INPR)** 
         * Status indicates that responsible person has started analyzing on claim/request.
