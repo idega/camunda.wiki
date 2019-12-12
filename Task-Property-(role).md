@@ -1,7 +1,13 @@
 ### Definition
-* Property defines who can view or edit current task;
-* This property can be used in all user tasks;
-* The value consist of role name and comma separated privileges or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
+* Property defines who can view or edit current task
+* This property can be used in all user tasks
+* The value consist of role name and comma separated privileges:
+    * The role name can be any sequence of symbols
+    * The comma separated privileges can have these values only:
+        * read
+        * write
+        * read,write
+
 ### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-role-editor-example.png)
 ### Code example
