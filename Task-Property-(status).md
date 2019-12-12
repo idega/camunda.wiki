@@ -2,16 +2,22 @@
 * Property defines what process status will be displayed after submitting task;
 * This property can be used in all tasks;
 * The value one of known statuses or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
-    * "Closed" **(SHUT)** status should be used when the last task is submitted. This custom status prevents submitting new tasks of process.
+    * "Closed" **(SHUT)**
+        * Status should be used when the last task is submitted
+        * Status prevents submitting new tasks of process
     * "Created" **(CREA)**
     * "Deleted" **(DELE)** 
-    * "Denied" **(AVSL)** status is used to show that client application or client request of some government service has been denied. 
+    * "Denied" **(AVSL)**
+        * Status notifies that client application or client request of some government service has been denied. 
     * "Error occurred" **(ERRR)**
     * "Finished" **(FINI)**
-    * "Granted" **(BVJD)** status is used to show that client application or client request of some government service has been approved. 
+    * "Granted" **(BVJD)** 
+        * Status notifies that client application or client request of some government service has been approved. 
     * "Inactive" **(TYST)**
     * "Moved" **(FLYT)**
-    * "Open" **(UBEH)** status should be used when new process instance is created. Process instance is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
+    * "Open" **(UBEH)** 
+        * Status should be used when new process instance is created. 
+        * Process instance is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
     * "Pending" **(PEND)**
     * "Placed" **(PLAC)**
     * "Reviewed" **(OMPR)**
