@@ -31,6 +31,8 @@
     * "Moved" **(FLYT)**
     * "Offered" **(OFFR)**
         * Status indicates that client got resolution offer of request/claim from responsible person.
+    * "On Hold" **(HOLD)**
+        * Status indicates that client request/claim can not be processed at the moment.
     * "Open" **(UBEH)** 
         * Status should be used when new claim/request is created. 
         * Claim/request is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
