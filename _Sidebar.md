@@ -56,6 +56,7 @@
                 * Decision
                 * Receipt
                 * Invitation
+                * Message
     * Server task
         * General
         * Connector
