@@ -3,7 +3,7 @@
 * This property can be used in all user tasks
 * The value consist of role name and comma separated privileges:
     * The role name can be any sequence of symbols
-        * Value must be assigned as role to group at `http://domain.com/workspace/content/users/?iw_language=en` ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-role-assignment-editor-example.png)
+        * Value must be assigned as role to group at `http://domain.com/workspace/content/users/?iw_language=en` ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-role-assingment-editor-example.png)
 
     * The comma separated privileges can have these values only:
         * read
