@@ -44,6 +44,8 @@
     * "Reviewed" **(OMPR)**
         * Status indicates that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request.
     * "Report" **(REPO)**
+    * "Spam" **(SPAM)**
+        * Status indicated that claim/request will not be processed because it is filled with wrong information.
     * "Waiting" **(WAIT)** 
         * Status indicates that current process is waiting for user action.
 ### [BPMN editor](https://bpmn.idega.is) example
