@@ -51,21 +51,6 @@
             * [Result Task](https://github.com/idega/camunda/wiki/Task-Property-(resultTask))
             * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
             * [Status](https://github.com/idega/camunda/wiki/Task-Property-(status))
-                * Closed
-                * Created
-                * Deleted
-                * Denied
-                * Error occurred
-                * Finished
-                * Granted
-                * Inactive
-                * Moved
-                * Open
-                * Pending
-                * Placed
-                * Reviewed
-                * Report
-                * Waiting
             * Timeline
             * Type
                 * Decision
