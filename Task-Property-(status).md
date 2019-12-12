@@ -25,6 +25,7 @@
     * "Pending" **(PEND)**
     * "Placed" **(PLAC)**
     * "Ready" **(KLAR)**
+        * Status indicates that claim/request has been processed by responsible person and information is ready for client to review.
     * "Reviewed" **(OMPR)**
         * Status indicates that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request.
     * "Report" **(REPO)**
