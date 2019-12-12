@@ -49,7 +49,7 @@
             * [Loading process variable](https://github.com/idega/camunda/wiki/Task-Property-(loadProcessVariables))
             * [Open Task](https://github.com/idega/camunda/wiki/Task-Property-(openTask))
             * [Result Task](https://github.com/idega/camunda/wiki/Task-Property-(resultTask))
-            * Role
+            * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
                 * Invited
                 * Handler
                 * Owner
