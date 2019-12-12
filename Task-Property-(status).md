@@ -21,7 +21,7 @@
     * "Pending" **(PEND)**
     * "Placed" **(PLAC)**
     * "Reviewed" **(OMPR)**
-        * Status defines that claim/request was reviewed by responsible person, but he has not decided whether to accept or reject claim/request
+        * Status defines that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request
     * "Report" **(REPO)**
     * "Waiting" **(WAIT)**
 ### [BPMN editor](https://bpmn.idega.is) example
