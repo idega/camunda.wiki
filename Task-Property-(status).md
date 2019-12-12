@@ -20,12 +20,15 @@
         * Status indicates that client request/claim has been processed and client agreed to decision.
     * "Granted" **(BVJD)** 
         * Status indicates that client request/claim has been approved. 
+    * "Grouped" **(GROU)**
     * "Inactive" **(TYST)**
     * "In Progess" **(INPR)** 
         * Status indicates that responsible person has started analyzing on claim/request.
     * "Locked" **(LOCK)**
         * Status indicates that client request/claim is not available form further processing. 
     * "Moved" **(FLYT)**
+    * "Offered" **(OFFR)**
+        * Status indicates that client got resolution offer of request/claim from responsible person.
     * "Open" **(UBEH)** 
         * Status should be used when new claim/request is created. 
         * Claim/request is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
