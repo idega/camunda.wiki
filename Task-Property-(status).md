@@ -3,14 +3,15 @@
 * This property can be used in all tasks;
 * The value one of known statuses or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
     * "Closed" **(SHUT)**
-        * Status should be used when the last task is submitted
-        * Status prevents submitting new tasks of process
+        * Status should be used when the last task is submitted.
+        * Status prevents submitting new tasks of process.
     * "Created" **(CREA)**
     * "Deleted" **(DELE)** 
     * "Denied" **(AVSL)**
-        * Status notifies that client application or client request/claim has been denied. 
+        * Status notifies that client request/claim has been denied. 
     * "Error occurred" **(ERRR)**
     * "Finished" **(FINI)**
+        * Status notifies that client request/claim has been processed and final decision has been made by responsible person.
     * "Granted" **(BVJD)** 
         * Status notifies that client request/claim of some government service has been approved. 
     * "Inactive" **(TYST)**
@@ -21,9 +22,10 @@
     * "Pending" **(PEND)**
     * "Placed" **(PLAC)**
     * "Reviewed" **(OMPR)**
-        * Status defines that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request
+        * Status defines that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request.
     * "Report" **(REPO)**
-    * "Waiting" **(WAIT)**
+    * "Waiting" **(WAIT)** 
+        * Status shows that current process is waiting for user action.
 ### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-status-editor-example.png)
 ### Code example
