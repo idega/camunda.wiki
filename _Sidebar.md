@@ -50,9 +50,6 @@
             * [Open Task](https://github.com/idega/camunda/wiki/Task-Property-(openTask))
             * [Result Task](https://github.com/idega/camunda/wiki/Task-Property-(resultTask))
             * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
-                * Invited
-                * Handler
-                * Owner
             * Status
                 * Closed
                 * Created
