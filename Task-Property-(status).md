@@ -2,6 +2,7 @@
 * Property defines what process status will be displayed after submitting task;
 * This property can be used in all tasks;
 * The value one of known statuses or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
+    * "Canceled" **(UPPS)**
     * "Closed" **(SHUT)**
         * Status should be used when the last task is submitted.
         * Status prevents submitting new tasks of process.
@@ -21,6 +22,7 @@
         * Claim/request is created after [initial task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask)) is submitted.
     * "Pending" **(PEND)**
     * "Placed" **(PLAC)**
+    * "Ready" **(KLAR)**
     * "Reviewed" **(OMPR)**
         * Status defines that claim/request was reviewed by responsible person, but the person has not yet decided whether to accept or reject claim/request.
     * "Report" **(REPO)**
