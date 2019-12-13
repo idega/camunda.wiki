@@ -36,6 +36,7 @@
                 * [default](https://github.com/idega/camunda/wiki/Property-(default))
                 * [headers](https://github.com/idega/camunda/wiki/Property-(headers))
                 * [hidden](https://github.com/idega/camunda/wiki/Property-(hidden))
+                * [indexes](https://github.com/idega/camunda/wiki/Property-(indexes))
                 * [inner](https://github.com/idega/camunda/wiki/Property-(inner))
                 * [readonly](https://github.com/idega/camunda/wiki/Property-(readonly))
                 * [required](https://github.com/idega/camunda/wiki/Property-(required))
