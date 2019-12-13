@@ -37,13 +37,13 @@
             value="Risk group and co-handling group|Maximum amount(in storage)" />
         <camunda:property 
             id="indexes" 
-            value="Explosive substance|Detonator|Detonating fuse|Fuse|Pyrotechnical articles|Pyrotechnic equipment for vehicles|Smokeless gunpowder|Black powder|Percussion caps|Ammunition|Other (what)" />
+            value="Explosive substance|Detonator|Detonating fuse" />
         <camunda:property 
             id="tooltips" 
             value=" For information about risk groups and co-handling groups, se information link at the top of the page (in Swedish).|-" />
         <camunda:property 
             id="rows" 
-            value="11" />
+            value="3" />
         <camunda:property 
             id="columns" 
             value="2" />
