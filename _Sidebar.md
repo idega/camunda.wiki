@@ -33,6 +33,7 @@
                 * [cellType](https://github.com/idega/camunda/wiki/Property-(cellType))
                 * [comment](https://github.com/idega/camunda/wiki/Property-(comment))
                 * [default](https://github.com/idega/camunda/wiki/Property-(default))
+                * [headers](https://github.com/idega/camunda/wiki/Property-(headers))
                 * [hidden](https://github.com/idega/camunda/wiki/Property-(hidden))
                 * [inner](https://github.com/idega/camunda/wiki/Property-(inner))
                 * [readonly](https://github.com/idega/camunda/wiki/Property-(readonly))
