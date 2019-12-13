@@ -30,6 +30,7 @@
                 * [URL](https://github.com/idega/camunda/wiki/Input-(url))
             * [Properties](https://github.com/idega/camunda/wiki/Properties)
                 * [alert](https://github.com/idega/camunda/wiki/Property-(alert))
+                * [cell](https://github.com/idega/camunda/wiki/Property-(cell))
                 * [cellType](https://github.com/idega/camunda/wiki/Property-(cellType))
                 * [columns](https://github.com/idega/camunda/wiki/Property-(columns))
                 * [comment](https://github.com/idega/camunda/wiki/Property-(comment))
