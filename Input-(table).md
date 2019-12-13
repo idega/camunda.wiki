@@ -2,15 +2,23 @@
 * A [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) representing table of inputs;
 * Property "[type](https://github.com/idega/camunda/wiki/Property-(type))" should be set to "table";
 ### Supported properties:
-* [alert](https://github.com/idega/camunda/wiki/Property-(alert));
-* [comment](https://github.com/idega/camunda/wiki/Property-(comment));
-* [hidden](https://github.com/idega/camunda/wiki/Property-(hidden));
-* [inner](https://github.com/idega/camunda/wiki/Property-(inner));
-* [readonly](https://github.com/idega/camunda/wiki/Property-(readonly));
-* [required](https://github.com/idega/camunda/wiki/Property-(required));
-* [styleClass](https://github.com/idega/camunda/wiki/Property-(styleClass));
-* [trailing](https://github.com/idega/camunda/wiki/Property-(trailing));
-* [type](https://github.com/idega/camunda/wiki/Property-(type));
+* [alert](https://github.com/idega/camunda/wiki/Property-(alert))
+* [cell](https://github.com/idega/camunda/wiki/Property-(cell))
+* [cellType](https://github.com/idega/camunda/wiki/Property-(cellType))
+* [columns](https://github.com/idega/camunda/wiki/Property-(columns))
+* [comment](https://github.com/idega/camunda/wiki/Property-(comment))
+* [headers](https://github.com/idega/camunda/wiki/Property-(headers))
+* [hidden](https://github.com/idega/camunda/wiki/Property-(hidden))
+* [indexes](https://github.com/idega/camunda/wiki/Property-(indexes))
+* [inner](https://github.com/idega/camunda/wiki/Property-(inner))
+* [readonly](https://github.com/idega/camunda/wiki/Property-(readonly))
+* [required](https://github.com/idega/camunda/wiki/Property-(required))
+* [rows](https://github.com/idega/camunda/wiki/Property-(rows))
+* [styleClass](https://github.com/idega/camunda/wiki/Property-(styleClass))
+* [tooltips](https://github.com/idega/camunda/wiki/Property-(tooltips))
+* [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
+* [type](https://github.com/idega/camunda/wiki/Property-(type))
+* [variable](https://github.com/idega/camunda/wiki/Property-(variable))       
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-table-ui-example.png)
 ### Code example
