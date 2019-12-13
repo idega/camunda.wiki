@@ -1,5 +1,5 @@
 ### Definition
-* Property defines tooltips of table;
+* Property defines additional explanations of headers;
 * This property can be used in table custom field;
 * The value can be simple text spitted by "|" symbol or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
 ### UI example
