@@ -18,7 +18,6 @@
 * [tooltips](https://github.com/idega/camunda/wiki/Property-(tooltips))
 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
 * [type](https://github.com/idega/camunda/wiki/Property-(type))
-* [variable](https://github.com/idega/camunda/wiki/Property-(variable))       
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-table-ui-example.png)
 ### Code example
