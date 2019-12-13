@@ -25,6 +25,7 @@
                 * [Postal Code](https://github.com/idega/camunda/wiki/Input-(postal-code))
                 * [Radio Box](https://github.com/idega/camunda/wiki/Input-(radio))
                 * [Simple Text](https://github.com/idega/camunda/wiki/Input-(text))
+                * [Table](https://github.com/idega/camunda/wiki/Input-(table))
                 * [Textarea](https://github.com/idega/camunda/wiki/Input-(textarea))
                 * [Time](https://github.com/idega/camunda/wiki/Input-(time))
                 * [URL](https://github.com/idega/camunda/wiki/Input-(url))
