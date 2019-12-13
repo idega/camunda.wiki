@@ -42,6 +42,7 @@
                 * [required](https://github.com/idega/camunda/wiki/Property-(required))
                 * [rows](https://github.com/idega/camunda/wiki/Property-(rows))
                 * [styleClass](https://github.com/idega/camunda/wiki/Property-(styleClass))
+                * [tooltips](https://github.com/idega/camunda/wiki/Property-(tooltips))
                 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
                 * [type](https://github.com/idega/camunda/wiki/Property-(type))
                 * [variable](https://github.com/idega/camunda/wiki/Property-(variable))
