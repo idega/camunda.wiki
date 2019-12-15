@@ -68,6 +68,20 @@
     * Server task
         * General
         * Connector
-    * Camunda server setup
-    * Camunda server and ePlatform
-        * Connection setup
+    * Server setup
+        * MariaDB server
+            * Configuration
+            * ePlatform user and database
+            * Camunda user and database
+        * LDAP server
+        * Camunda Application 
+            * Building Camunda application
+            * Deploying Camunda application
+            * Configuring Camunda application
+                * Tomcat
+                    * server.xml
+                     * bpm-platform.xml
+        * ePlatform application
+            * Building ePlatform
+            * Deploying ePlatform
+            * Configuring ePlatorm
