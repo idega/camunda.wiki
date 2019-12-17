@@ -70,7 +70,8 @@
         * [Connector](https://github.com/idega/camunda/wiki/Connector)
             * [Headers](https://github.com/idega/camunda/wiki/Input-Parameter-(headers))
             * [Method](https://github.com/idega/camunda/wiki/Input-Parameter-(method))
-            * Payload
+            * [Payload](https://github.com/idega/camunda/wiki/Input-Parameter-(payload))
+                * Handler
             * URL
     * Server setup
         * MariaDB server
