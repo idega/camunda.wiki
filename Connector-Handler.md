@@ -1,4 +1,5 @@
 ### Tips
+* Handler class must be placed on one of [ePlatform](http://idega.is/pages/vorur/eplatform/) modules
 * Handler class must implement interface com.idega.camunda.connector.handler.CamundaServiceTaskExecutable to support Camunda HTTP [connector](https://docs.camunda.org/manual/7.7/reference/connect/http-connector/) 
 ```
 package com.idega.camunda.connector.handler;
