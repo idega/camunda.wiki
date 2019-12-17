@@ -1,4 +1,4 @@
-## These configuration files should be created under /etc/my.cnf.d/
+## Configuration files to be created under /etc/my.cnf.d/
 ### encoding.cnf
 ```
 [mysqld]
