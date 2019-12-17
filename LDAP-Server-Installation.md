@@ -1,6 +1,6 @@
 ### Tips
 This is recommended configuration of LDAP server for integration of [ePlatform](http://idega.is/pages/vorur/eplatform/) and Camunda framework
-### CentOS
+### CentOS 7
 ```
 #!/bin/bash
 #
