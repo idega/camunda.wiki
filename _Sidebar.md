@@ -69,7 +69,7 @@
         * General
         * [Connector](https://github.com/idega/camunda/wiki/Connector)
             * [Headers](https://github.com/idega/camunda/wiki/Input-Parameter-(headers))
-            * Method
+            * [Method](https://github.com/idega/camunda/wiki/Input-Parameter-(method))
             * Payload
             * URL
     * Server setup
