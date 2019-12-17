@@ -1,4 +1,6 @@
-The following configuration must be placed to /etc/openldap/slapd.d/base.ldif
+### Tips
+* Configuration creates group and user directories required by [ePlatform](http://idega.is/pages/vorur/eplatform/)
+* The following configuration must be placed to /etc/openldap/slapd.d/base.ldif
 
 ```
 # Root
