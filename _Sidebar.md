@@ -92,6 +92,4 @@
                 * [bpm-platform.xml](https://github.com/idega/camunda/wiki/Document-(bpm-platform.xml))
             * Deploying Camunda application
         * ePlatform Framework
-            * Building ePlatform
-            * Deploying ePlatform
             * Configuring ePlatorm
