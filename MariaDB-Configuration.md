@@ -1,6 +1,6 @@
-### Tips
+## Tips
 These configuration files should be created under /etc/my.cnf.d/
-* /etc/my.cnf.d/encoding.cnf
+### encoding.cnf
 ```
 [mysqld]
 
