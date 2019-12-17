@@ -75,7 +75,7 @@
             * [URL](https://github.com/idega/camunda/wiki/Input-Parameter-(url))
     * Server setup
         * MariaDB server
-            * Configuration
+            * [MariaDB Configuration](https://github.com/idega/camunda/wiki/MariaDB-Configuration)
             * ePlatform user and database
             * Camunda user and database
         * LDAP server
