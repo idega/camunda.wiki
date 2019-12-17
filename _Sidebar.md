@@ -85,7 +85,7 @@
                 * [domain.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(domain.ldif))
                 * [logging.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(logging.ldif))
                 * [monitor.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(monitor.ldif))
-        * Camunda Framework 
+        * [Camunda BPM Framework](https://github.com/idega/camunda/wiki/Camunda-BPM-Platform)
             * [Building Camunda application](https://github.com/idega/camunda/wiki/Building-Camunda-application)
             * [Configuring Camunda application](https://github.com/idega/camunda/wiki/Configuring-Camunda-Application)
                 * [server.xml](https://github.com/idega/camunda/wiki/Document-(server.xml))
