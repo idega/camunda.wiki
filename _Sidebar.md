@@ -80,7 +80,7 @@
             * Configuring Camunda application
                 * Tomcat
                     * server.xml
-                     * bpm-platform.xml
+                    * [bpm-platform.xml](https://github.com/idega/camunda/wiki/Document-(bpm-platform.xml))
         * ePlatform application
             * Building ePlatform
             * Deploying ePlatform
