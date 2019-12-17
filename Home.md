@@ -11,4 +11,4 @@ Welcome to the camunda wiki!
     * [Connector](https://github.com/idega/camunda/wiki/Connector)
 * [Camunda server setup](https://github.com/idega/camunda/wiki/Camunda-BPM-Platform)
 * Camunda server and ePlatform
-    * Connection setup
+    * [Connection setup](https://github.com/idega/camunda/wiki/Configuring-ePlatform)
