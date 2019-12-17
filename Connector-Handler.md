@@ -25,7 +25,7 @@ public interface MessagingBean {
 
 }
 ```
-* Implementation can do whatever that it requires on ePlatform
+* Implementation can do whatever that it requires on [ePlatform](http://idega.is/pages/vorur/eplatform/)
 ```
 /*
  * (non-Javadoc)
