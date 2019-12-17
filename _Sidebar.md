@@ -82,7 +82,7 @@
             * [LDAP Server Installation](https://github.com/idega/camunda/wiki/LDAP-Server-Installation)
                 * [base.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(base.ldif))
                 * [database.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(database.ldif))
-                * domain.ldif
+                * [domain.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(domain.ldif))
                 * logging.ldif
                 * monitor.ldif
         * Camunda Framework 
