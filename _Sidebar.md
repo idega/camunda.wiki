@@ -73,11 +73,11 @@
             * [Payload](https://github.com/idega/camunda/wiki/Input-Parameter-(payload))
                 * [Handler](https://github.com/idega/camunda/wiki/Connector-Handler)
             * [URL](https://github.com/idega/camunda/wiki/Input-Parameter-(url))
-    * Server setup
-        * [MariaDB server](https://github.com/idega/camunda/wiki/MariaDB-Server)
+    * Server Setup
+        * [MariaDB Server](https://github.com/idega/camunda/wiki/MariaDB-Server)
             * [MariaDB Configuration](https://github.com/idega/camunda/wiki/MariaDB-Configuration)
-            * [ePlatform user and database](https://github.com/idega/camunda/wiki/MariaDB-Database-(ePlatform))
-            * [Camunda user and database](https://github.com/idega/camunda/wiki/MariaDB-Database-(Camunda))
+            * [MariaDB ePlatform Framework Setup](https://github.com/idega/camunda/wiki/MariaDB-Database-(ePlatform))
+            * [MariaDB Camunda Framework Setup](https://github.com/idega/camunda/wiki/MariaDB-Database-(Camunda))
         * LDAP server
         * Camunda Framework 
             * Building Camunda application
