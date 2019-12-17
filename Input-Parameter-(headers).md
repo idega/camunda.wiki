@@ -1,5 +1,7 @@
 ### Definition
 * 
+### [BPMN editor](https://bpmn.idega.is) example
+![Example](https://github.com/idega/camunda/blob/master/docs/images/connector-headers-editor-example.png)
 ### Code Example
 ```
 <camunda:inputParameter 
