@@ -26,7 +26,7 @@
     factory="org.camunda.bpm.container.impl.jndi.ProcessEngineServiceObjectFactory" />
 ```
 
-###
+### Process Application Service
 ```
 <Resource 
     name="global/camunda-bpm-platform/process-engine/ProcessApplicationService!org.camunda.bpm.ProcessApplicationService" 
@@ -34,4 +34,20 @@
     type="org.camunda.bpm.ProcessApplicationService"
     description="camunda BPM platform Process Application Service"
     factory="org.camunda.bpm.container.impl.jndi.ProcessApplicationServiceObjectFactory" />
+```
+
+## HTTP Connector Configuration
+```
+<Connector
+    acceptorThreadCount="2"
+    connectionTimeout="60000"
+    keepAliveTimeout="60000"
+    maxConnections="-1"
+    maxCookieCount="-1"
+    maxThreads="800"
+    minSpareThreads="100"
+    processorCache="800"
+    port="8080"
+    protocol="org.apache.coyote.http11.Http11NioProtocol"
+    redirectPort="8443" />
 ```
