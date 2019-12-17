@@ -1,6 +1,7 @@
 ### Tips
-* ePlatform uses Camunda HTTP [connector](https://docs.camunda.org/manual/7.7/reference/connect/#connectors)
-* ePlatform requires JSON type content
+* ePlatform uses Camunda HTTP [connector](https://docs.camunda.org/manual/7.7/reference/connect/http-connector/)
+* ePlatform requires JSON type of content
+* This parameter is mandatory
 ### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/connector-headers-editor-example.png)
 ### Code Example
