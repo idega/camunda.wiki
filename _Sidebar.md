@@ -65,7 +65,7 @@
                 * Receipt
                 * Invitation
                 * Message
-    * Server task
+    * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
         * General
         * Connector
     * Server setup
