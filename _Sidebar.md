@@ -78,7 +78,8 @@
             * [MariaDB Configuration](https://github.com/idega/camunda/wiki/MariaDB-Configuration)
             * [MariaDB ePlatform Framework Setup](https://github.com/idega/camunda/wiki/MariaDB-Database-(ePlatform))
             * [MariaDB Camunda Framework Setup](https://github.com/idega/camunda/wiki/MariaDB-Database-(Camunda))
-        * LDAP server
+        * LDAP Server
+            * LDAP Server Installation
         * Camunda Framework 
             * Building Camunda application
             * Deploying Camunda application
