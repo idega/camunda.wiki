@@ -10,3 +10,22 @@
     * Property "camunda.security.initialized" defines if user initialized for secure [Camunda REST services](https://docs.camunda.org/manual/7.7/reference/rest/) access at LDAP server. Value 'false' is loaded by default.
     * Property "camunda.security.password" defines password for accessing [Camunda REST services](https://docs.camunda.org/manual/7.7/reference/rest/). Default value if random sequence of symbols.
     * Property "camunda.security.username" defines username for accessing [Camunda REST services](https://docs.camunda.org/manual/7.7/reference/rest/). Value "Administrator" is loaded by default.
+* LDAP server connection properties:
+    * Property "ldap.auto_sync_enabled" defines if users and groups should be synchronized with LDAP server. Value "false" is loaded by default.
+    * Property "ldap.dn.admin" defines administrator user for accessing LDAP server. Value "cn=ldapadm,dc=domain,dc=ldap,dc=idega,dc=is " is loaded by default.	
+    * Property "ldap.dn.admin.pass" defines password of administrator user. No default value.
+ldap.dn.base 	ou=domain,dc=ldap,dc=idega,dc=is 
+ldap.dn.domain 	ou=domain,dc=ldap,dc=idega,dc=is 	
+ldap.dn.groups 	ou=Groups,ou=domain,dc=ldap,dc=idega,dc=is 	
+ldap.dn.users 	ou=Users,ou=domain,dc=ldap,dc=idega,dc=is 	
+ldap.domain 	localhost 	
+ldap.ou.domain 	ou=domain 	
+ldap.ou.domain.initialized 	true 	
+ldap.ou.groups 	ou=Groups 	
+ldap.ou.groups.initialized 	false 	
+ldap.ou.users 	ou=Users 	
+ldap.ou.users.initialized 	true 	
+ldap.port 	389 	
+ldap.response.size 	0 	
+ldap.response.timeout 	0 	
+ldap.timeout 	0
