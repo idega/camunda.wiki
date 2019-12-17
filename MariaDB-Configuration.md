@@ -1,3 +1,9 @@
+## Configuration to be added to /usr/lib/systemd/system/mariadb.service
+### mariadb.service
+```
+LimitNOFILE=32768
+LimitNPROC=65535 
+```
 ## Configuration to be added to /etc/security/limits.conf
 ### limits.conf
 ```
