@@ -5,7 +5,7 @@ Welcome to the camunda wiki!
 * [User task](https://github.com/idega/camunda/wiki/User-Task)
     * General
     * [Forms](https://github.com/idega/camunda/wiki/Forms)
-    * Extensions
+    * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
 * Server task
     * General
     * Connector
