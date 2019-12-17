@@ -1,3 +1,7 @@
+### Tips
+[bpm-platform.xml](https://docs.camunda.org/manual/7.7/installation/full/tomcat/manual/#add-bpm-platform-xml) file is main configuration file of [Camunda process engine](https://docs.camunda.org/manual/7.7/user-guide/process-engine/process-engine-concepts/). There are few important settings specific to ePlatform:
+* In [properties](https://docs.camunda.org/manual/7.11/user-guide/spring-boot-integration/configuration/#camunda-engine-properties) section use value "[full](https://docs.camunda.org/manual/7.7/reference/deployment-descriptors/tags/process-engine/#configuration-properties)" of [history](https://docs.camunda.org/manual/7.7/reference/deployment-descriptors/tags/process-engine/#configuration-properties) property
+*
 ### Example
 ```
 <?xml version="1.0" encoding="UTF-8"?>
