@@ -73,7 +73,7 @@
             * [Payload](https://github.com/idega/camunda/wiki/Input-Parameter-(payload))
                 * [Handler](https://github.com/idega/camunda/wiki/Connector-Handler)
             * [URL](https://github.com/idega/camunda/wiki/Input-Parameter-(url))
-    * Server Setup
+    * [Server Setup](https://github.com/idega/camunda/wiki/Server-Setup)
         * [MariaDB Server](https://github.com/idega/camunda/wiki/MariaDB-Server)
             * [MariaDB Configuration](https://github.com/idega/camunda/wiki/MariaDB-Configuration)
             * [MariaDB ePlatform Framework Setup](https://github.com/idega/camunda/wiki/MariaDB-Database-(ePlatform))
@@ -90,5 +90,4 @@
             * [Configuring Camunda application](https://github.com/idega/camunda/wiki/Configuring-Camunda-Application)
                 * [server.xml](https://github.com/idega/camunda/wiki/Document-(server.xml))
                 * [bpm-platform.xml](https://github.com/idega/camunda/wiki/Document-(bpm-platform.xml))
-        * ePlatform Framework
-            * [Configuring ePlatform](https://github.com/idega/camunda/wiki/Configuring-ePlatform)
+        * [Configuring ePlatform](https://github.com/idega/camunda/wiki/Configuring-ePlatform)
