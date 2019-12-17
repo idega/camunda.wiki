@@ -79,14 +79,14 @@
             * ePlatform user and database
             * Camunda user and database
         * LDAP server
-        * Camunda Application 
+        * Camunda Framework 
             * Building Camunda application
             * Deploying Camunda application
             * Configuring Camunda application
                 * Tomcat
                     * [server.xml](https://github.com/idega/camunda/wiki/Document-(server.xml))
                     * [bpm-platform.xml](https://github.com/idega/camunda/wiki/Document-(bpm-platform.xml))
-        * ePlatform application
+        * ePlatform Framework
             * Building ePlatform
             * Deploying ePlatform
             * Configuring ePlatorm
