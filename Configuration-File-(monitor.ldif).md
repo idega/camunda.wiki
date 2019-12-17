@@ -1,0 +1,8 @@
+### monitor.ldif
+Configuration defines monitoring of LDAP server
+```
+dn: olcDatabase={1}monitor,cn=config
+changetype: modify
+replace: olcAccess
+olcAccess: {0}to * by dn.base="gidNumber=0+uidNumber=0,cn=peercred,cn=external, cn=auth" read by dn.base="cn=ldapadm,dc=ldap,dc=domain,dc=idega,dc=is" read by * none
+```
