@@ -1,5 +1,5 @@
 ### Tips
-* Handler class must implement interface com.idega.camunda.connector.handler.CamundaServiceTaskExecutable
+* Handler class must implement interface com.idega.camunda.connector.handler.CamundaServiceTaskExecutable to support Camunda HTTP [connector](https://docs.camunda.org/manual/7.7/reference/connect/http-connector/) 
 ```
 package com.idega.camunda.connector.handler;
 
@@ -11,7 +11,7 @@ public interface CamundaServiceTaskExecutable {
 
 }
 ```
-* Handler class must implement interface com.idega.camunda.service.MessagingBean
+* Handler class must implement interface com.idega.camunda.service.MessagingBean to support localization 
 ```
 package com.idega.camunda.service;
 
