@@ -2,7 +2,7 @@ Welcome to the camunda wiki!
 * Process
     * Localization bundle
     * Lanes
-* User task
+* [User task](https://github.com/idega/camunda/wiki/User-Task)
     * General
     * [Forms](https://github.com/idega/camunda/wiki/Forms)
     * Extensions
