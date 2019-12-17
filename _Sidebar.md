@@ -91,4 +91,4 @@
                 * [server.xml](https://github.com/idega/camunda/wiki/Document-(server.xml))
                 * [bpm-platform.xml](https://github.com/idega/camunda/wiki/Document-(bpm-platform.xml))
         * ePlatform Framework
-            * [Configuring ePlatorm](https://github.com/idega/camunda/wiki/Configuring-ePlatform)
+            * [Configuring ePlatform](https://github.com/idega/camunda/wiki/Configuring-ePlatform)
