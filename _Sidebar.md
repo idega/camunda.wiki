@@ -84,7 +84,7 @@
                 * [database.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(database.ldif))
                 * [domain.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(domain.ldif))
                 * [logging.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(logging.ldif))
-                * monitor.ldif
+                * [monitor.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(monitor.ldif))
         * Camunda Framework 
             * Building Camunda application
             * Deploying Camunda application
