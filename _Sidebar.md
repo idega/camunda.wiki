@@ -68,7 +68,7 @@
     * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
         * General
         * [Connector](https://github.com/idega/camunda/wiki/Connector)
-            * Headers
+            * [Headers](https://github.com/idega/camunda/wiki/Input-Parameter-(headers))
             * Method
             * Payload
             * URL
