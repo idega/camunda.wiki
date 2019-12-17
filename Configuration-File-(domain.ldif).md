@@ -1,5 +1,5 @@
-### Tips
-* Configuration allows to set domain name for LDAP server
+### domain.ldif
+* Configuration allows to set domain name
 ```
 dn: cn=config
 changetype: modify
