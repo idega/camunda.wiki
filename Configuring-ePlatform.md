@@ -6,7 +6,7 @@
     * Property "camunda.connector_only_http" defines if Camunda HTTP [connector](https://docs.camunda.org/manual/7.7/reference/connect/http-connector/) can access HTTPS protocol or not. Value "false" is loaded by default.
     * Property "camunda.domain" defines domain name and port where Camunda BPM Platform is deployed. Example: http://localhost:8090
     * Property "camunda.engine_path" defines URI to default engine of Camunda BPM Platform. Value "/camunda/engine/default" is loaded by default.
-camunda.security.enable 	true 	
-camunda.security.initialized 	false 	
-camunda.security.password 	췝ᗗ⚭ₓ䭕ǔ塢鰷ⳅ䴼啦많ꬫ勿? 	
-camunda.security.username 	Administrator 	
+    * Property "camunda.security.enable" allows to secure [Camunda REST services](https://docs.camunda.org/manual/7.7/reference/rest/) when needed. Value 'false' is loaded by default.
+    * Property "camunda.security.initialized" defines if user initialized for secure [Camunda REST services](https://docs.camunda.org/manual/7.7/reference/rest/) access at LDAP server. Value 'false' is loaded by default.
+    * Property "camunda.security.password" defines password for accessing [Camunda REST services](https://docs.camunda.org/manual/7.7/reference/rest/). Default value if random sequence of symbols.
+    * Property "camunda.security.username" defines username for accessing [Camunda REST services](https://docs.camunda.org/manual/7.7/reference/rest/). Value "Administrator" is loaded by default.
