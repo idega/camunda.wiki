@@ -68,6 +68,10 @@
     * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
         * General
         * [Connector](https://github.com/idega/camunda/wiki/Connector)
+            * Headers
+            * Method
+            * Payload
+            * URL
     * Server setup
         * MariaDB server
             * Configuration
