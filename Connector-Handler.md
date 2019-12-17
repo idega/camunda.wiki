@@ -1,5 +1,5 @@
 ### Tips
-* Handler class must implement interface
+* Handler class must implement interface com.idega.camunda.connector.handler.CamundaServiceTaskExecutable
 ```
 package com.idega.camunda.connector.handler;
 
