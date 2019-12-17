@@ -2,7 +2,7 @@
     * Process
         * Localization bundle
         * Lanes
-    * User Task
+    * [User Task](https://github.com/idega/camunda/wiki/User-Task)
         * General
         * [Forms](https://github.com/idega/camunda/wiki/Forms)
             * [Visual Elements](https://github.com/idega/camunda/wiki/Visual-Elements)
