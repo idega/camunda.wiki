@@ -84,6 +84,7 @@
                 * domain.ldif
                 * database.ldif
                 * logging.ldif
+                * monitor.ldif
         * Camunda Framework 
             * Building Camunda application
             * Deploying Camunda application
