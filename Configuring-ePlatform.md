@@ -14,8 +14,8 @@
     * Property "ldap.auto_sync_enabled" defines if users and groups should be synchronized with LDAP server. Value "false" is loaded by default.
     * Property "ldap.dn.admin" defines administrator user for accessing LDAP server. Value "cn=ldapadm,dc=domain,dc=ldap,dc=idega,dc=is " is loaded by default.	
     * Property "ldap.dn.admin.pass" defines password of administrator user. No default value.
-ldap.dn.base 	ou=domain,dc=ldap,dc=idega,dc=is 
-ldap.dn.domain 	ou=domain,dc=ldap,dc=idega,dc=is 	
+    * Property "ldap.dn.base" defines main directory on LDAP server. Value "ou=domain,dc=ldap,dc=idega,dc=is" is loaded by default.
+     * Property "ldap.dn.domain" defines directory for domain on LDAP server. Value "ou=domain,dc=ldap,dc=idega,dc=is" is loaded by default.
 ldap.dn.groups 	ou=Groups,ou=domain,dc=ldap,dc=idega,dc=is 	
 ldap.dn.users 	ou=Users,ou=domain,dc=ldap,dc=idega,dc=is 	
 ldap.domain 	localhost 	
