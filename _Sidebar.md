@@ -78,7 +78,7 @@
             * [MariaDB Configuration](https://github.com/idega/camunda/wiki/MariaDB-Configuration)
             * [MariaDB ePlatform Framework Setup](https://github.com/idega/camunda/wiki/MariaDB-Database-(ePlatform))
             * [MariaDB Camunda Framework Setup](https://github.com/idega/camunda/wiki/MariaDB-Database-(Camunda))
-        * LDAP Server
+        * [LDAP Server](https://github.com/idega/camunda/wiki/LDAP-Server)
             * [LDAP Server Installation](https://github.com/idega/camunda/wiki/LDAP-Server-Installation)
                 * [base.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(base.ldif))
                 * [database.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(database.ldif))
