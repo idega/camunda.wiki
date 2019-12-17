@@ -1,33 +1,14 @@
 ### Tips
-This is recommended configuration of LDAP server for integration of [ePlatform](http://idega.is/pages/vorur/eplatform/) and Camunda framework
+This is recommended configuration of LDAP server for integration of [ePlatform](http://idega.is/pages/vorur/eplatform/) and Camunda framework 
+Please create following configuration files before proceeding with installation:
+* [base.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(base.ldif))
+* [database.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(database.ldif))
+* [domain.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(domain.ldif))
+* [logging.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(logging.ldif))
+* [monitor.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(monitor.ldif))
 ### CentOS 7
 ```
 #!/bin/bash
-#
-# Removing old stuff
-#
-yum remove -y openldap-servers openldap-clients;
-
-#
-# Cleaning up old configuration
-#
-rm -Rf /etc/openldap
-
-#
-# Cleaning up database
-#
-rm -rf /var/lib/ldap
-
-#
-# Removing old user
-#
-userdel ldap
-
-#
-# Reconfiguring openldap
-#
-yum reinstall -y openldap
-
 #
 # Install required stuff
 # It is important to reinstall all these packages when cleaning
