@@ -4,7 +4,7 @@
     * Process Definition ID
     * Process Instance ID
     * Task ID
-    * Handler Bean Name
+    * [Handler Bean Name](https://github.com/idega/camunda/wiki/Connector-Handler)
     * Variables
 * This parameter is [mandatory](https://docs.camunda.org/manual/7.7/reference/connect/http-connector/#using-the-generic-api) when declaring [service task](https://docs.camunda.org/manual/7.7/reference/bpmn20/tasks/service-task/)
 ### [BPMN editor](https://bpmn.idega.is) example
