@@ -1,5 +1,5 @@
-### Tips
-* Configuration defines Administrator user for LDAP server
+### database.ldif
+Configuration defines Administrator user
 ```
 dn: olcDatabase={2}hdb,cn=config
 changetype: modify
