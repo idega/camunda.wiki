@@ -1,3 +1,9 @@
+## Configuration to be added to /etc/security/limits.conf
+### limits.conf
+```
+mysql   soft    nofile          32768
+mysql   hard    nofile          32768
+```
 ## Configuration files to be created under /etc/my.cnf.d/
 ### encoding.cnf
 ```
