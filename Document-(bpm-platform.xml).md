@@ -1,7 +1,18 @@
 ### Tips
 [bpm-platform.xml](https://docs.camunda.org/manual/7.7/installation/full/tomcat/manual/#add-bpm-platform-xml) file is main configuration file of [Camunda process engine](https://docs.camunda.org/manual/7.7/user-guide/process-engine/process-engine-concepts/). There are few important settings specific to ePlatform:
 * In [properties](https://docs.camunda.org/manual/7.11/user-guide/spring-boot-integration/configuration/#camunda-engine-properties) section use [history](https://docs.camunda.org/manual/7.7/reference/deployment-descriptors/tags/process-engine/#configuration-properties) property: `<property name="history">full</property>`
-*
+* [LdapIdentityProviderPlugin](https://docs.camunda.org/manual/7.7/user-guide/process-engine/identity-service/#configuration-properties-of-the-ldap-plugin) must have these properties:
+    * `<property name="userSearchFilter">(objectClass=inetOrgPerson)</property>`
+    * `<property name="userIdAttribute">cn</property>`
+    * `<property name="userFirstnameAttribute">givenName</property>`
+    * `<property name="userLastnameAttribute">sn</property>`
+    * `<property name="userEmailAttribute">mail</property>`
+    * `<property name="userPasswordAttribute">userPassword</property>`
+    * `<property name="groupSearchFilter">(objectClass=groupOfUniqueNames)</property>`
+    * `<property name="groupIdAttribute">ou</property>`
+    * `<property name="groupNameAttribute">cn</property>`
+    * `<property name="groupTypeAttribute">businessCategory</property>`
+    * `<property name="groupMemberAttribute">uniqueMember</property>`
 ### Example
 ```
 <?xml version="1.0" encoding="UTF-8"?>
