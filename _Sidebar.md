@@ -74,7 +74,7 @@
                 * [Handler](https://github.com/idega/camunda/wiki/Connector-Handler)
             * [URL](https://github.com/idega/camunda/wiki/Input-Parameter-(url))
     * Server setup
-        * MariaDB server
+        * [MariaDB server](https://github.com/idega/camunda/wiki/MariaDB-Server)
             * [MariaDB Configuration](https://github.com/idega/camunda/wiki/MariaDB-Configuration)
             * [ePlatform user and database](https://github.com/idega/camunda/wiki/MariaDB-Database-(ePlatform))
             * [Camunda user and database](https://github.com/idega/camunda/wiki/MariaDB-Database-(Camunda))
