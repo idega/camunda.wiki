@@ -9,6 +9,6 @@ Welcome to the camunda wiki!
 * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
     * General
     * [Connector](https://github.com/idega/camunda/wiki/Connector)
-* Camunda server setup
+* [Camunda server setup](https://github.com/idega/camunda/wiki/Camunda-BPM-Platform)
 * Camunda server and ePlatform
     * Connection setup
