@@ -51,3 +51,8 @@
     protocol="org.apache.coyote.http11.Http11NioProtocol"
     redirectPort="8443" />
 ```
+
+## Listener
+```
+<Listener className="org.camunda.bpm.container.impl.tomcat.TomcatBpmPlatformBootstrap" />
+```
