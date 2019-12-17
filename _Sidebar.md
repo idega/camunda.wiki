@@ -87,7 +87,7 @@
                 * [monitor.ldif](https://github.com/idega/camunda/wiki/Configuration-File-(monitor.ldif))
         * Camunda Framework 
             * Building Camunda application
-            * Configuring Camunda application
+            * [Configuring Camunda application](https://github.com/idega/camunda/wiki/Configuring-Camunda-Application)
                 * [server.xml](https://github.com/idega/camunda/wiki/Document-(server.xml))
                 * [bpm-platform.xml](https://github.com/idega/camunda/wiki/Document-(bpm-platform.xml))
             * Deploying Camunda application
