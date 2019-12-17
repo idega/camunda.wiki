@@ -71,7 +71,7 @@
             * [Headers](https://github.com/idega/camunda/wiki/Input-Parameter-(headers))
             * [Method](https://github.com/idega/camunda/wiki/Input-Parameter-(method))
             * [Payload](https://github.com/idega/camunda/wiki/Input-Parameter-(payload))
-                * Handler
+                * [Handler](https://github.com/idega/camunda/wiki/Connector-Handler)
             * [URL](https://github.com/idega/camunda/wiki/Input-Parameter-(url))
     * Server setup
         * MariaDB server
