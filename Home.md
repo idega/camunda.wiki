@@ -8,7 +8,7 @@ Welcome to the camunda wiki!
     * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
 * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
     * General
-    * Connector
+    * [Connector](https://github.com/idega/camunda/wiki/Connector)
 * Camunda server setup
 * Camunda server and ePlatform
     * Connection setup
