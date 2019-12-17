@@ -25,3 +25,14 @@ public interface MessagingBean {
 
 }
 ```
+* Implementation can do whatever that it requires on ePlatform
+```
+/*
+ * (non-Javadoc)
+ * @see com.idega.camunda.connector.handler.CamundaServiceTaskExecutable#execute(com.idega.camunda.connector.model.ConnectorData)
+ */
+@Override
+public void execute(ConnectorData data) throws Exception {
+    // Whatever I need...
+}
+```
