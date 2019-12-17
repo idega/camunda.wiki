@@ -1,5 +1,6 @@
 ### Tips
 * Camunda provides possibility to inform [ePlatform](http://idega.is/pages/vorur/eplatform/) when changes are made on process instance via Camunda HTTP [connector](https://docs.camunda.org/manual/7.7/reference/connect/http-connector)
+* [ePlatform](http://idega.is/pages/vorur/eplatform/) requires connector id to be set to `<camunda:connectorId>http-connector</camunda:connectorId>`
 * [ePlatform](http://idega.is/pages/vorur/eplatform/) requires these input parameters to be defined:
     * [Headers](https://github.com/idega/camunda/wiki/Input-Parameter-(headers))
     * [Method](https://github.com/idega/camunda/wiki/Input-Parameter-(method))
