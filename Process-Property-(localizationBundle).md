@@ -1,6 +1,7 @@
 ### Definition
 * Property defines [Apache Maven](https://maven.apache.org/) module which contains user interface localization;
 * The value can be name of module
+### [BPMN editor](https://bpmn.idega.is) example
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/process-localization-editor-example.png)
 ### Code example
 ```
