@@ -59,7 +59,7 @@
             * [Result Task](https://github.com/idega/camunda/wiki/Task-Property-(resultTask))
             * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
             * [Status](https://github.com/idega/camunda/wiki/Task-Property-(status))
-            * Timeline
+            * [Timeline](https://github.com/idega/camunda/wiki/Task-Property-(timelineTask))
             * Type
                 * Decision
                 * Receipt
