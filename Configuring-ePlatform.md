@@ -16,16 +16,16 @@
     * Property "ldap.dn.admin.pass" defines password of administrator user. No default value.
     * Property "ldap.dn.base" defines main directory on LDAP server. Value "ou=domain,dc=ldap,dc=idega,dc=is" is loaded by default.
      * Property "ldap.dn.domain" defines directory for domain on LDAP server. Value "ou=domain,dc=ldap,dc=idega,dc=is" is loaded by default.
-     * ldap.dn.groups 	ou=Groups,ou=domain,dc=ldap,dc=idega,dc=is 	
-     * ldap.dn.users 	ou=Users,ou=domain,dc=ldap,dc=idega,dc=is 	
-     * ldap.domain 	localhost 	
-     * ldap.ou.domain 	ou=domain 	
-     * ldap.ou.domain.initialized 	true 	
-     * ldap.ou.groups 	ou=Groups 	
-     * ldap.ou.groups.initialized 	false 	
-     * ldap.ou.users 	ou=Users 	
-     * ldap.ou.users.initialized 	true 	
-     * ldap.port 	389 	
-     * ldap.response.size 	0 	
-     * ldap.response.timeout 	0 	
-     * ldap.timeout 	0
+     * Property "ldap.dn.groups 	Value "ou=Groups,ou=domain,dc=ldap,dc=idega,dc=is 	
+     * Property "ldap.dn.users 	Value "ou=Users,ou=domain,dc=ldap,dc=idega,dc=is 	
+     * Property "ldap.domain 	Value "localhost" is loaded by default
+     * Property "ldap.ou.domain 	Value "ou=domain" is loaded by default
+     * Property "ldap.ou.domain.initialized 	Value "true" is loaded by default
+     * Property "ldap.ou.groups 	Value "ou=Groups" is loaded by default
+     * Property "ldap.ou.groups.initialized 	Value "false" is loaded by default
+     * Property "ldap.ou.users 	Value "ou=Users" is loaded by default
+     * Property "ldap.ou.users.initialized 	Value "true" is loaded by default
+     * Property "ldap.port 	Value "389" is loaded by default
+     * Property "ldap.response.size 	Value "0" is loaded by default
+     * Property "ldap.response.timeout Value "0" is loaded by default
+     * Property "ldap.timeout 	Value "0" is loaded by default
