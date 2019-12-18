@@ -51,7 +51,7 @@
         * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
             * [Auto Submitted Task](https://github.com/idega/camunda/wiki/Task-Property-(autoSubmit))
             * [File Viewer](https://github.com/idega/camunda/wiki/Task-Property-(fileViewer))
-            * Help Text
+            * [Help Text](https://github.com/idega/camunda/wiki/Task-Property-(helpText))
             * [Hidden](https://github.com/idega/camunda/wiki/Task-Property-(hidden))
             * [Initial Task](https://github.com/idega/camunda/wiki/Task-Property-(initialTask))
             * [Loading process variable](https://github.com/idega/camunda/wiki/Task-Property-(loadProcessVariables))
