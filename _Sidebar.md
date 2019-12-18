@@ -1,5 +1,5 @@
 * [Documentation](https://github.com/idega/camunda/wiki)
-    * Process
+    * [Process](https://github.com/idega/camunda/wiki/Process)
         * [Localization bundle](https://github.com/idega/camunda/wiki/Process-Property-(localizationBundle))
         * Lanes
     * [User Task](https://github.com/idega/camunda/wiki/User-Task)
