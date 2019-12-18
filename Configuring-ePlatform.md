@@ -16,16 +16,16 @@
     * Property "ldap.dn.admin.pass" defines password of administrator user. No default value.
     * Property "ldap.dn.base" defines main directory on LDAP server. Value "ou=domain,dc=ldap,dc=idega,dc=is" is loaded by default.
      * Property "ldap.dn.domain" defines directory for domain on LDAP server. Value "ou=domain,dc=ldap,dc=idega,dc=is" is loaded by default.
-     * Property "ldap.dn.groups 	Value "ou=Groups,ou=domain,dc=ldap,dc=idega,dc=is 	
-     * Property "ldap.dn.users 	Value "ou=Users,ou=domain,dc=ldap,dc=idega,dc=is 	
-     * Property "ldap.domain 	Value "localhost" is loaded by default
-     * Property "ldap.ou.domain 	Value "ou=domain" is loaded by default
-     * Property "ldap.ou.domain.initialized 	Value "true" is loaded by default
-     * Property "ldap.ou.groups 	Value "ou=Groups" is loaded by default
-     * Property "ldap.ou.groups.initialized 	Value "false" is loaded by default
-     * Property "ldap.ou.users 	Value "ou=Users" is loaded by default
-     * Property "ldap.ou.users.initialized 	Value "true" is loaded by default
-     * Property "ldap.port 	Value "389" is loaded by default
-     * Property "ldap.response.size 	Value "0" is loaded by default
-     * Property "ldap.response.timeout Value "0" is loaded by default
-     * Property "ldap.timeout 	Value "0" is loaded by default
+     * Property "ldap.dn.groups" defines directory for storing group on LDAP server. Value "ou=Groups,ou=domain,dc=ldap,dc=idega,dc=is 	
+     * Property "ldap.dn.users" defines directory for storing users on LDAP server. Value "ou=Users,ou=domain,dc=ldap,dc=idega,dc=is 	
+     * Property "ldap.domain" defines domain name of LDAP server. Value "localhost" is loaded by default
+     * Property "ldap.ou.domain" defines domain name of [ePlatform](http://idega.is/pages/vorur/eplatform/). Value "ou=domain" is loaded by default.
+     * Property "ldap.ou.domain.initialized" defines if domain directory on LDAP server is created. Value "false" is loaded by default.
+     * Property "ldap.ou.groups" defines name of directory for storing groups on LDAP server. Value "ou=Groups" is loaded by default
+     * Property "ldap.ou.groups.initialized" defines if group directory on LDAP server is created. Value "false" is loaded by default.
+     * Property "ldap.ou.users" defines name of directory for storing users on LDAP server. Value "ou=Users" is loaded by default
+     * Property "ldap.ou.users.initialized" defines if group directory on LDAP server is created. Value "false" is loaded by default.
+     * Property "ldap.port" defines port number of LDAP server. Value "389" is loaded by default.
+     * Property "ldap.response.size" defines HTTP response size of LDAP server. Value "0" is loaded by default.
+     * Property "ldap.response.timeout" defines HTTP response timeout of LDAP server. Value "0" is loaded by default.
+     * Property "ldap.timeout" defines HTTP request timeout of LDAP server.Value "0" is loaded by default.
