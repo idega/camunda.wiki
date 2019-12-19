@@ -63,7 +63,7 @@
             * Type
                 * [Decision](https://github.com/idega/camunda/wiki/Task-Type-(decision))
                 * [Receipt](https://github.com/idega/camunda/wiki/Task-Type-(receipt))
-                * Invitation
+                * [Invitation](https://github.com/idega/camunda/wiki/Task-Type-(invite))
                 * Message
     * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
         * General
