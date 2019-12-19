@@ -61,7 +61,7 @@
             * [Status](https://github.com/idega/camunda/wiki/Task-Property-(status))
             * [Timeline](https://github.com/idega/camunda/wiki/Task-Property-(timelineTask))
             * Type
-                * Decision
+                * [Decision](https://github.com/idega/camunda/wiki/Task-Type-(decision))
                     * Templates
                     * Signature profiles
                 * Receipt
