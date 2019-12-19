@@ -1,5 +1,5 @@
 ### Definition
-* Task type decorates form with additional fields:
+* Task type appends form with additional fields:
     * WYSIWYG editor
     * Signature chooser
 * Templates of WYSIWYG editor can be used for this task type
