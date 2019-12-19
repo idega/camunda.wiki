@@ -63,7 +63,7 @@
                 * [Decision](https://github.com/idega/camunda/wiki/Task-Type-(decision))
                 * [Receipt](https://github.com/idega/camunda/wiki/Task-Type-(receipt))
                 * [Invitation](https://github.com/idega/camunda/wiki/Task-Type-(invite))
-                * Message
+                * [Message](https://github.com/idega/camunda/wiki/Task-Type-(message))
     * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
         * [Connector](https://github.com/idega/camunda/wiki/Connector)
             * [Headers](https://github.com/idega/camunda/wiki/Input-Parameter-(headers))
