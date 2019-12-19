@@ -5,9 +5,9 @@
     * Selection of people to invite
     * Selection of people who are inviting
 ### UI example
-![example](https://github.com/idega/camunda/blob/master/docs/images/task-property-type-invite-ui-example.png)
+![example](https://github.com/idega/camunda/blob/master/docs/images/task-property-type-invitation-ui-example.png)
 ### UI editor example
-![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-type-receipt-editor-example.png)
+![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-type-invitation-editor-example.png)
 ### Code example
 ```
 <camunda:property id="type" value="invite" />
