@@ -6,9 +6,9 @@
 * PDF file is generated from filled template when task is submitted
 
 ### UI example
-![example](https://github.com/idega/camunda/blob/master/docs/images/task-type-decision-ui-example.png)
+![example](https://github.com/idega/camunda/blob/master/docs/images/task-property-type-decision-ui-example.png)
 ### [BPMN editor](https://bpmn.idega.is) example
-![Example](https://github.com/idega/camunda/blob/master/docs/images/task-type-decision-editor-example.png)
+![Example](https://github.com/idega/camunda/blob/master/docs/images/task-property-type-decision-editor-example.png)
 ### Code example
 ```
 <camunda:property id="type" value="decision" />
