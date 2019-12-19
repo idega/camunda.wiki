@@ -1,0 +1,2 @@
+### Definition
+* ePlatform does not provide BPMN 2.0 lanes functionality. Instead of it ePlatform provides [roles](https://github.com/idega/camunda/wiki/Task-Property-(role)) which can be defined in each user task.
