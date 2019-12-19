@@ -64,7 +64,7 @@
                 * [Decision](https://github.com/idega/camunda/wiki/Task-Type-(decision))
                     * Templates
                     * Signature profiles
-                * Receipt
+                * [Receipt](https://github.com/idega/camunda/wiki/Task-Type-(receipt))
                     * Templates
                     * Signature profiles
                 * Invitation
