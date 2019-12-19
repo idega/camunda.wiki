@@ -62,7 +62,11 @@
             * [Timeline](https://github.com/idega/camunda/wiki/Task-Property-(timelineTask))
             * Type
                 * Decision
+                    * Templates
+                    * Signature profiles
                 * Receipt
+                    * Templates
+                    * Signature profiles
                 * Invitation
                 * Message
     * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
