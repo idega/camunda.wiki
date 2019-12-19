@@ -3,7 +3,6 @@
         * [Localization bundle](https://github.com/idega/camunda/wiki/Process-Property-(localizationBundle))
         * Lanes
     * [User Task](https://github.com/idega/camunda/wiki/User-Task)
-        * General
         * [Forms](https://github.com/idega/camunda/wiki/Forms)
             * [Visual Elements](https://github.com/idega/camunda/wiki/Visual-Elements)
                 * [Checkbox](https://github.com/idega/camunda/wiki/Input-(checkbox))
@@ -66,7 +65,6 @@
                 * [Invitation](https://github.com/idega/camunda/wiki/Task-Type-(invite))
                 * Message
     * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
-        * General
         * [Connector](https://github.com/idega/camunda/wiki/Connector)
             * [Headers](https://github.com/idega/camunda/wiki/Input-Parameter-(headers))
             * [Method](https://github.com/idega/camunda/wiki/Input-Parameter-(method))
