@@ -60,7 +60,7 @@
             * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
             * [Status](https://github.com/idega/camunda/wiki/Task-Property-(status))
             * [Timeline](https://github.com/idega/camunda/wiki/Task-Property-(timelineTask))
-            * Type
+            * [Type](https://github.com/idega/camunda/wiki/Type)
                 * [Decision](https://github.com/idega/camunda/wiki/Task-Type-(decision))
                 * [Receipt](https://github.com/idega/camunda/wiki/Task-Type-(receipt))
                 * [Invitation](https://github.com/idega/camunda/wiki/Task-Type-(invite))
