@@ -1,6 +1,6 @@
 ### Definition
-* Property defines included visual component;
-* This property can be used in custom fields of "group" type;
+* Property defines included visual component
+* This property can be used in custom fields of "group" type
 * The value can be variable name like "string_owner_name" or [expression](https://docs.oracle.com/javaee/6/tutorial/doc/gjddd.html)
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-ui-example.png)
