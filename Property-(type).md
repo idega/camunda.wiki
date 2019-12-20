@@ -1,6 +1,6 @@
 ### Definition
 * Property defines way the field will be displayed. Possible options are:
-* [Checkbox](https://github.com/idega/camunda/wiki/Input-(checkbox))
+    * [Checkbox](https://github.com/idega/camunda/wiki/Input-(checkbox))
     * [Color](https://github.com/idega/camunda/wiki/Input-(color))
     * [Date](https://github.com/idega/camunda/wiki/Input-(date))
     * [E-Mail](https://github.com/idega/camunda/wiki/Input-(eMail))
