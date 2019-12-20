@@ -8,17 +8,17 @@
         * Groups amount can be decreased by using "x" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-minus-ui-example.png)
         * If no [default](https://github.com/idega/camunda/wiki/Property-(default)) property is defined, it is assumed that group should not be repeated;
 ### Supported properties
-* [alert](https://github.com/idega/camunda/wiki/Property-(alert));
-* [comment](https://github.com/idega/camunda/wiki/Property-(comment));
-* [default](https://github.com/idega/camunda/wiki/Property-(default));
-* [hidden](https://github.com/idega/camunda/wiki/Property-(hidden));
-* [inner](https://github.com/idega/camunda/wiki/Property-(inner));
-* [readonly](https://github.com/idega/camunda/wiki/Property-(readonly));
-* [required](https://github.com/idega/camunda/wiki/Property-(required));
-* [styleClass](https://github.com/idega/camunda/wiki/Property-(styleClass));
-* [trailing](https://github.com/idega/camunda/wiki/Property-(trailing));
-* [type](https://github.com/idega/camunda/wiki/Property-(type));
-* [variable](https://github.com/idega/camunda/wiki/Property-(variable));
+* [alert](https://github.com/idega/camunda/wiki/Property-(alert))
+* [comment](https://github.com/idega/camunda/wiki/Property-(comment))
+* [default](https://github.com/idega/camunda/wiki/Property-(default))
+* [hidden](https://github.com/idega/camunda/wiki/Property-(hidden))
+* [inner](https://github.com/idega/camunda/wiki/Property-(inner))
+* [readonly](https://github.com/idega/camunda/wiki/Property-(readonly))
+* [required](https://github.com/idega/camunda/wiki/Property-(required))
+* [styleClass](https://github.com/idega/camunda/wiki/Property-(styleClass))
+* [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
+* [type](https://github.com/idega/camunda/wiki/Property-(type))
+* [variable](https://github.com/idega/camunda/wiki/Property-(variable))
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-plus-ui-example.png)
 ![example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-ui-example.png)
