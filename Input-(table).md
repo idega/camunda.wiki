@@ -1,7 +1,7 @@
 ### Definition
-* A [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) representing table of inputs;
-* Property "[type](https://github.com/idega/camunda/wiki/Property-(type))" should be set to "table";
-### Supported properties:
+* A [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) representing table of inputs
+* Property "[type](https://github.com/idega/camunda/wiki/Property-(type))" should be set to "table"
+### Supported properties
 * [alert](https://github.com/idega/camunda/wiki/Property-(alert))
 * [cell](https://github.com/idega/camunda/wiki/Property-(cell))
 * [cellType](https://github.com/idega/camunda/wiki/Property-(cellType))
