@@ -9,6 +9,7 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/input-group-properties-editor-example.png)
 ### Code example
 ```
+```
 <!-- 
     Defining first inner field 
 -->
@@ -70,23 +71,28 @@
 -->
 <camunda:formField 
     id="string_group" 
-    type="string">
+    type="string"
+    label="2. Manager">
     <camunda:properties>
         <camunda:property 
             id="type" 
             value="group" />
         <camunda:property 
-            id="variable" 
-            value="string_description" />
+            id="default" 
+            value="1" />
         <camunda:property 
             id="variable" 
-            value="string_description_of_feed_handling" />
+            value="string_first_description" />
         <camunda:property 
             id="variable" 
-            value="string_measures_to_prevent_inconveniencing" />
+            value="string_second_description" />
         <camunda:property 
             id="variable" 
-            value="string_other_information" />
+            value="string_third_description" />
+        <camunda:property 
+            id="variable" 
+            value="string_other_description" />
     </camunda:properties>
 </camunda:formField>
+```
 ```
