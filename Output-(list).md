@@ -11,8 +11,11 @@
 * [type](https://github.com/idega/camunda/wiki/Property-(type));
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/output-list-ui-example.png)
+### [BPMN editor](https://bpmn.idega.is) example
+![example](https://github.com/idega/camunda/blob/master/docs/images/output-list-editor-example.png)
 ### Code example
 ```
+<camunda:formField
     id="string_optional_attachments" 
     label="Other relevant attachments" 
     type="string">
