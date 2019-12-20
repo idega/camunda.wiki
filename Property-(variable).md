@@ -5,7 +5,8 @@
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-ui-example.png)
 ### [BPMN editor](https://bpmn.idega.is) example
-![Example](https://github.com/idega/camunda/blob/master/docs/images/property-variable-editor-example.png)
+![Example](https://github.com/idega/camunda/blob/master/docs/images/input-group-editor-example.png)
+![Example](https://github.com/idega/camunda/blob/master/docs/images/input-group-properties-editor-example.png)
 ### Code example
 ```
 <!-- 
