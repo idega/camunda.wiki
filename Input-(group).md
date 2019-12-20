@@ -4,8 +4,8 @@
         * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must be created first;
         * Included [form field](https://docs.camunda.org/manual/7.7/reference/bpmn20/custom-extensions/extension-elements/#formfield) must have property [inner](https://github.com/idega/camunda/wiki/Property-(inner)) set to "true";
     * Property [default](https://github.com/idega/camunda/wiki/Property-(default)) defines amount of times this group should be repeated by default: 
-        * Rendered groups amount can be increased by using "+" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-plus-ui-example.png)
-        * Rendered groups amount can be decreased by using "x" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-minus-ui-example.png)
+        * Groups amount can be increased by using "+" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-plus-ui-example.png)
+        * Groups amount can be decreased by using "x" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-minus-ui-example.png)
         * If no [default](https://github.com/idega/camunda/wiki/Property-(default)) property is defined, it is assumed that group should not be repeated;
 ### Supported properties
 * [alert](https://github.com/idega/camunda/wiki/Property-(alert));
