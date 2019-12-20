@@ -13,6 +13,8 @@
 * [type](https://github.com/idega/camunda/wiki/Property-(type));
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-color-ui-example.png)
+### [BPMN editor](https://bpmn.idega.is) example
+![example](https://github.com/idega/camunda/blob/master/docs/images/input-checkbox-editor-example.png)
 ### Code example
 ```
 <camunda:formField 
