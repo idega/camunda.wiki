@@ -24,6 +24,9 @@
     type="string">
     <camunda:properties>
         <camunda:property 
+            id="type" 
+            value="radio" />
+        <camunda:property 
             id="option" 
             value="yes" 
             name="Yes" />
