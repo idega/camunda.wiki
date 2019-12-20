@@ -14,7 +14,7 @@
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-color-ui-example.png)
 ### [BPMN editor](https://bpmn.idega.is) example
-![example](https://github.com/idega/camunda/blob/master/docs/images/input-checkbox-editor-example.png)
+![example](https://github.com/idega/camunda/blob/master/docs/images/input-color-editor-example.png)
 ### Code example
 ```
 <camunda:formField 
