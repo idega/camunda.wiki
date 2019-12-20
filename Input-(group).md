@@ -7,7 +7,7 @@
         * Rendered groups amount can be increased by using "+" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-plus-ui-example.png)
         * Rendered groups amount can be decreased by using "x" button: ![example](https://github.com/idega/camunda/blob/master/docs/images/input-group-minus-ui-example.png)
         * If no [default](https://github.com/idega/camunda/wiki/Property-(default)) property is defined, it is assumed that group should not be repeated;
-### Supported properties:
+### Supported properties
 * [alert](https://github.com/idega/camunda/wiki/Property-(alert));
 * [comment](https://github.com/idega/camunda/wiki/Property-(comment));
 * [default](https://github.com/idega/camunda/wiki/Property-(default));
