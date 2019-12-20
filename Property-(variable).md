@@ -9,7 +9,6 @@
 ![Example](https://github.com/idega/camunda/blob/master/docs/images/input-group-properties-editor-example.png)
 ### Code example
 ```
-```
 <!-- 
     Defining first inner field 
 -->
@@ -94,5 +93,4 @@
             value="string_other_description" />
     </camunda:properties>
 </camunda:formField>
-```
 ```
