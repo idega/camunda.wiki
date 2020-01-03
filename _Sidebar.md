@@ -57,6 +57,7 @@
             * [Open Task](https://github.com/idega/camunda/wiki/Task-Property-(openTask))
             * [Result Task](https://github.com/idega/camunda/wiki/Task-Property-(resultTask))
             * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
+            * [Start Task Key](https://github.com/idega/camunda/wiki/Task-Property-(startTaskKey))
             * [Status](https://github.com/idega/camunda/wiki/Task-Property-(status))
             * [Timeline](https://github.com/idega/camunda/wiki/Task-Property-(timelineTask))
             * [Type](https://github.com/idega/camunda/wiki/Type)
