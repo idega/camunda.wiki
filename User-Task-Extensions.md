@@ -11,6 +11,7 @@
     * [Result Task](https://github.com/idega/camunda/wiki/Task-Property-(resultTask))
     * [Role](https://github.com/idega/camunda/wiki/Task-Property-(role))
     * [Status](https://github.com/idega/camunda/wiki/Task-Property-(status))
+    * [Start Task Key](https://github.com/idega/camunda/wiki/Task-Property-(startTaskKey))
     * Timeline
     * Type
         * Decision
