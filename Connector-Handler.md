@@ -219,3 +219,151 @@ public class ConnectorData implements Serializable {
 
 }
 ```
+ePlatform has default variant of service handler
+```
+package com.idega.egov.dashboard.process.handler;
+
+import org.springframework.beans.factory.config.BeanDefinition;
+import org.springframework.context.annotation.Scope;
+import org.springframework.stereotype.Service;
+
+import com.idega.camunda.connector.handler.CamundaServiceTaskExecutable;
+import com.idega.camunda.connector.model.ConnectorData;
+import com.idega.camunda.connector.model.message.EmailMessage;
+import com.idega.camunda.service.MessagingBean;
+import com.idega.egov.dashboard.DashboardConstants;
+import com.idega.restful.bean.LocalizedText;
+import com.idega.util.StringUtil;
+
+@Service("defaultHandlerForServiceTask")
+@Scope(BeanDefinition.SCOPE_PROTOTYPE)
+public class DefaultHandlerForServiceTask extends DefaultServiceTaskHandler implements CamundaServiceTaskExecutable, MessagingBean {
+
+	private String bundleIdentifier = DashboardConstants.IW_BUNDLE_IDENTIFIER;
+
+	private String status;
+
+	private String quotedVariable;
+
+	private String quotedVariableForMessage;
+
+	private String overviewAboutVariable;
+
+	private String attachmentVariable;
+
+	private Boolean messageForOwner;
+
+	private Boolean messageForSubscribers;
+
+	private Boolean messageForHandler;
+
+	private Boolean needToSendEmail;
+
+	private Boolean overviewNeeded;
+
+	private LocalizedText overview;
+
+	private LocalizedText messageSubject;
+
+	private LocalizedText messageBody;
+
+	private LocalizedText caseLogMessage;
+
+	@Override
+	public void execute(ConnectorData data) throws Exception {
+		this.bundleIdentifier = StringUtil.isEmpty(data.getBundleIdentifier()) ? DashboardConstants.IW_BUNDLE_IDENTIFIER : data.getBundleIdentifier();
+		this.status = data.getStatus();
+		this.quotedVariable = data.getQuotedVariable();
+		this.quotedVariableForMessage = data.getQuotedVariableForMessage();
+		this.overviewAboutVariable = data.getOverviewAboutVariable();
+		this.attachmentVariable = data.getAttachmentVariable();
+		this.messageForOwner = data.getMessageForOwner();
+		this.messageForSubscribers = data.getMessageForSubscribers();
+		this.messageForHandler = data.getMessageForHandler();
+		this.needToSendEmail = data.getNeedToSendEmail();
+		this.overviewNeeded = data.getOverviewNeeded();
+		this.overview = data.getOverview();
+		this.messageSubject = data.getMessageSubject();
+		this.messageBody = data.getMessageBody();
+		this.caseLogMessage = data.getCaseLogMessage();
+
+		super.execute(data);
+	}
+
+	@Override
+	public EmailMessage getOverview() {
+		return overview == null ? null : new EmailMessage(overview);
+	}
+
+	@Override
+	public String getBundleIdentifier() {
+		return bundleIdentifier;
+	}
+
+	@Override
+	public String getStatus() {
+		return status;
+	}
+
+	@Override
+	public String getQuotedVariable() {
+		return quotedVariable;
+	}
+
+	@Override
+	public String getQuotedVariableForMessage() {
+		return quotedVariableForMessage;
+	}
+
+	@Override
+	public String getAttachmentVariable() {
+		return attachmentVariable;
+	}
+
+	@Override
+	public LocalizedText getMessageSubject() {
+		return messageSubject;
+	}
+
+	@Override
+	public LocalizedText getMessageBody() {
+		return messageBody;
+	}
+
+	@Override
+	public LocalizedText getCaseMessage() {
+		return caseLogMessage;
+	}
+
+	@Override
+	public boolean isMessageForOwner() {
+		return messageForOwner == null ? false : messageForOwner;
+	}
+
+	@Override
+	public boolean isMessageForSubscribers() {
+		return messageForSubscribers == null ? false : messageForSubscribers;
+	}
+
+	@Override
+	public boolean isMessageForHandler() {
+		return messageForHandler == null ? false : messageForHandler;
+	}
+
+	@Override
+	public boolean doNeedToSendEmail() {
+		return needToSendEmail == null ? false : needToSendEmail;
+	}
+
+	@Override
+	public String getOverviewAboutVariable() {
+		return overviewAboutVariable;
+	}
+
+	@Override
+	protected boolean isOverviewNeeded() {
+		return overviewNeeded == null ? false : overviewNeeded;
+	}
+
+}
+```
