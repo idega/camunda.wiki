@@ -219,7 +219,7 @@ public class ConnectorData implements Serializable {
 
 }
 ```
-ePlatform has default variant of service handler
+* [ePlatform](http://idega.is/pages/vorur/eplatform/) has default variant of service handler
 ```
 package com.idega.egov.dashboard.process.handler;
 
@@ -364,6 +364,5 @@ public class DefaultHandlerForServiceTask extends DefaultServiceTaskHandler impl
 	protected boolean isOverviewNeeded() {
 		return overviewNeeded == null ? false : overviewNeeded;
 	}
-
 }
 ```
