@@ -220,7 +220,7 @@ public class ConnectorData implements Serializable {
 }
 ```
 * [ePlatform](http://idega.is/pages/vorur/eplatform/) has default variant of service handler. The handler can make decent amount of actions if correct properties are set:
-    * status;
+    * [status](https://github.com/idega/camunda/wiki/Task-Property-(status));
     * quotedVariable;
     * quotedVariableForMessage;
     * overviewAboutVariable - variable's name for {3} in overview - data will be taken from case by provided variable's name. Can be null
