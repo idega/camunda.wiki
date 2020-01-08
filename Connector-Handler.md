@@ -223,16 +223,16 @@ public class ConnectorData implements Serializable {
     * status;
     * quotedVariable;
     * quotedVariableForMessage;
-    * overviewAboutVariable;
+    * overviewAboutVariable - variable's name for {3} in overview - data will be taken from case by provided variable's name. Can be null
     * attachmentVariable;
-    * messageForOwner;
-    * messageForSubscribers;
-    * messageForHandler;
-    * needToSendEmail;
+    * messageForOwner - true or false Informs if message should be sent to case's owner
+    * messageForSubscribers - true or false Informs if message should be sent to third parties invited to a case
+    * messageForHandler - true or false Informs if message should be sent to case's handler(s)
+    * needToSendEmail - true or false Informs if if email should be sent
     * overviewNeeded;
     * overview;
-    * messageSubject;
-    * messageBody;
+    * messageSubject - Message's subject, localisable, i.e. new LocalizedText("message.email.subject", "This is a subject for email message")
+    * messageBody - Message's body, localisable, i.e. new LocalizedText("message.email.body", "This is an actual message")
     * caseLogMessage;
 ```
 package com.idega.egov.dashboard.process.handler;
