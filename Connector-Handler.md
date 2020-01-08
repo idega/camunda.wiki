@@ -220,6 +220,20 @@ public class ConnectorData implements Serializable {
 }
 ```
 * [ePlatform](http://idega.is/pages/vorur/eplatform/) has default variant of service handler
+    * status;
+    * quotedVariable;
+    * quotedVariableForMessage;
+    * overviewAboutVariable;
+    * attachmentVariable;
+    * messageForOwner;
+    * messageForSubscribers;
+    * messageForHandler;
+    * needToSendEmail;
+    * overviewNeeded;
+    * overview;
+    * messageSubject;
+    * messageBody;
+    * caseLogMessage;
 ```
 package com.idega.egov.dashboard.process.handler;
 
