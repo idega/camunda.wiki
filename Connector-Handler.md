@@ -219,7 +219,7 @@ public class ConnectorData implements Serializable {
 
 }
 ```
-* [ePlatform](http://idega.is/pages/vorur/eplatform/) has default variant of service handler
+* [ePlatform](http://idega.is/pages/vorur/eplatform/) has default variant of service handler. The handler can make decent amount of actions if correct properties are set:
     * status;
     * quotedVariable;
     * quotedVariableForMessage;
