@@ -225,11 +225,11 @@ public class ConnectorData implements Serializable {
     * quotedVariableForMessage;
     * overviewAboutVariable - variable's name for {3} in overview - data will be taken from case by provided variable's name. Can be null
     * attachmentVariable;
-    * messageForOwner - true or false Informs if message should be sent to case's owner
-    * messageForSubscribers - true or false Informs if message should be sent to third parties invited to a case
-    * messageForHandler - true or false Informs if message should be sent to case's handler(s)
-    * needToSendEmail - true or false Informs if if email should be sent
-    * overviewNeeded - true or false Informs if overview needs to be included into a message;
+    * messageForOwner property defines if message should be sent to case's owner. Possible values are "true" or "false".
+    * messageForSubscribers property defines if message should be sent to third parties invited to a case. Possible values are "true" or "false".
+    * messageForHandler property defines if message should be sent to case's handler(s). Possible values are "true" or "false".
+    * needToSendEmail property defines if email should be sent at all. Possible values are "true" or "false".
+    * overviewNeeded - property defines if overview needs to be included into a message. Possible values are "true" or "false".
     * overview - Enables to add overview about case in a message, i.e. new LocalizedText("message.email.user_message.overview", "ODR: {0}<br />Case number: {1}<br />Consumer: {2}<br/>Seller:{3}")
     * messageSubject - Message's subject, localisable, i.e. new LocalizedText("message.email.subject", "This is a subject for email message")
     * messageBody - Message's body, localisable, i.e. new LocalizedText("message.email.body", "This is an actual message")
