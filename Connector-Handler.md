@@ -221,19 +221,19 @@ public class ConnectorData implements Serializable {
 ```
 * [ePlatform](http://idega.is/pages/vorur/eplatform/) has default variant of service handler. The handler can make decent amount of actions if correct properties are set:
     * [status](https://github.com/idega/camunda/wiki/Task-Property-(status)) to be set after this task will be executed;
-    * quotedVariable;
-    * quotedVariableForMessage;
+    * quotedVariable property defines variable, which can be qouted in message;
+    * quotedVariableForMessage property defines variable, which can be qouted in message;
     * overviewAboutVariable - variable's name for {3} in overview - data will be taken from case by provided variable's name. Can be null
-    * attachmentVariable;
+    * attachmentVariable attachment which can be used in task;
     * messageForOwner property defines if message should be sent to case's owner. Possible values are "true" or "false".
     * messageForSubscribers property defines if message should be sent to third parties invited to a case. Possible values are "true" or "false".
     * messageForHandler property defines if message should be sent to case's handler(s). Possible values are "true" or "false".
     * needToSendEmail property defines if email should be sent at all. Possible values are "true" or "false".
-    * overviewNeeded - property defines if overview needs to be included into a message. Possible values are "true" or "false".
+    * overviewNeeded property defines if overview needs to be included into a message. Possible values are "true" or "false".
     * overview - Enables to add overview about case in a message, i.e. new LocalizedText("message.email.user_message.overview", "ODR: {0}<br />Case number: {1}<br />Consumer: {2}<br/>Seller:{3}")
-    * messageSubject - Message's subject, localisable, i.e. new LocalizedText("message.email.subject", "This is a subject for email message")
-    * messageBody - Message's body, localisable, i.e. new LocalizedText("message.email.body", "This is an actual message")
-    * caseLogMessage;
+    * messageSubject - Message's subject, localize, i.e. new LocalizedText("message.email.subject", "This is a subject for email message")
+    * messageBody - Message's body, localizable, i.e. new LocalizedText("message.email.body", "This is an actual message")
+    * caseLogMessage defines info about case;
 ```
 package com.idega.egov.dashboard.process.handler;
 
