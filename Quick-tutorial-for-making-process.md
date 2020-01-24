@@ -1,7 +1,7 @@
 ## Main check-points to make sure process is correctly designed
 1. Draw your business model as a BPMN model.
 2. We advise to create a [server task](https://github.com/idega/camunda/wiki/Server-Task) for each human task.
-2.1 We advise to use handler bean "defaultHandlerForServiceTask" as a [server task](https://github.com/idega/camunda/wiki/Connector-Handler). It will enable:
+2.1. We advise to use handler bean "defaultHandlerForServiceTask" as a [server task](https://github.com/idega/camunda/wiki/Connector-Handler). It will enable:
 * Change status
 * Create case log
 * Send email
