@@ -7,6 +7,6 @@
 * Send email
 * Provide localised message
 * And more
-4. Make sure [initial form](https://github.com/idega/camunda/wiki/Task-Property-(startTaskKey)) for start event is declared.
+4. Make sure [initial form](https://github.com/idega/camunda/wiki/Task-Property-(startTaskKey)) for process' start event is declared.
 5. Make sure [roles](https://github.com/idega/camunda/wiki/Task-Property-(role)) are defined for each human task, i.e. which roles can write and read.
 6. Make sure [status](https://github.com/idega/camunda/wiki/Task-Property-(status)) changes for [timeline](https://github.com/idega/camunda/wiki/Task-Property-(timelineTask)) are declared if case's status must change after executing task.
