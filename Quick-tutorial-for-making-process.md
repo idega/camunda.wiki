@@ -1,1 +1,1 @@
-# Quick tutorial for making process
+## Main check-points to make sure process is correctly designed
