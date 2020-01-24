@@ -7,6 +7,7 @@ Welcome to the camunda wiki!
     * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
 * [Server task](https://github.com/idega/camunda/wiki/Server-Task)
     * [Connector](https://github.com/idega/camunda/wiki/Connector)
+* [Quick tutorial](https://github.com/idega/camunda/wiki/Quick-tutorial-for-making-process)
 * [Camunda server setup](https://github.com/idega/camunda/wiki/Camunda-BPM-Platform)
 * [Camunda server and ePlatform](https://github.com/idega/camunda/wiki/Server-Setup)
     * [Connection setup](https://github.com/idega/camunda/wiki/Configuring-ePlatform)
