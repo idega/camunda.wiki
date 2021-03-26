@@ -48,6 +48,7 @@
                 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
                 * [type](https://github.com/idega/camunda/wiki/Property-(type))
                 * [variable](https://github.com/idega/camunda/wiki/Property-(variable))
+                * [variables](https://github.com/idega/camunda/wiki/Property-(variables))
         * [Extensions](https://github.com/idega/camunda/wiki/User-Task-Extensions)
             * [Auto Submitted Task](https://github.com/idega/camunda/wiki/Task-Property-(autoSubmit))
             * [File Viewer](https://github.com/idega/camunda/wiki/Task-Property-(fileViewer))
