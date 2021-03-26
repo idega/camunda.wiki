@@ -19,3 +19,4 @@
 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
 * [type](https://github.com/idega/camunda/wiki/Property-(type))
 * [variable](https://github.com/idega/camunda/wiki/Property-(variable))
+* [variables](https://github.com/idega/camunda/wiki/Property-(variables))
