@@ -12,6 +12,7 @@
 * [styleClass](https://github.com/idega/camunda/wiki/Property-(styleClass))
 * [trailing](https://github.com/idega/camunda/wiki/Property-(trailing))
 * [type](https://github.com/idega/camunda/wiki/Property-(type))
+* [type](https://github.com/idega/camunda/wiki/Property-(sumFields))
 ### UI example
 ![example](https://github.com/idega/camunda/blob/master/docs/images/input-number-ui-example.png)
 ### [BPMN editor](https://bpmn.idega.is) example
